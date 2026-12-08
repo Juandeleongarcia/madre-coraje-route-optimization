@@ -71980,7 +71980,8 @@
       }
     ],
     "interpretation": "Cruce positivo en el precio de instalación.",
-    "reasonable_price_crossing": true,
+    "reasonable_price_crossing": false,
+    "moderate_change_definition": "Precio ±50% del base; definición de exploración, no cotización de mercado",
     "limitations": "Sensibilidad contable a políticas fijas. El coste del sensor no altera la ruta una vez instalado; sí la elección de conjunto. Costes de episodio exigirían reoptimizar políticas para una nueva recomendación.",
     "risk_reoptimized": {
       "parameter": "factor común de α de servicio frente a calibración temporal interna",
@@ -72247,6 +72248,73 @@
       ],
       "capacity_restored": true,
       "elapsed_seconds": 24.254465400008485
-    }
+    },
+    "driver_grid": [
+      {
+        "eur_hour": 15,
+        "net_saving": -2806.0935999999974
+      },
+      {
+        "eur_hour": 21,
+        "net_saving": -2268.937119999997
+      },
+      {
+        "eur_hour": 30,
+        "net_saving": -1463.202399999996
+      },
+      {
+        "eur_hour": 35,
+        "net_saving": -1015.5719999999956
+      },
+      {
+        "eur_hour": 46.34386761935734,
+        "net_saving": 0.0
+      },
+      {
+        "eur_hour": 50,
+        "net_saving": 327.31920000000537
+      }
+    ],
+    "overflow_grid": [
+      {
+        "multiplier": 0.5,
+        "net_saving": -2435.6037866666734
+      },
+      {
+        "multiplier": 1,
+        "net_saving": -2268.9371200000064
+      },
+      {
+        "multiplier": 2,
+        "net_saving": -1935.603786666673
+      },
+      {
+        "multiplier": 3,
+        "net_saving": -1602.27045333334
+      },
+      {
+        "multiplier": 7.806811360000019,
+        "net_saving": 0.0
+      }
+    ],
+    "monthly_grid": [
+      {
+        "eur_month": 0,
+        "net_saving": -324.93712000000596
+      },
+      {
+        "eur_month": 0.9,
+        "net_saving": -1296.9371200000055
+      },
+      {
+        "eur_month": 1.8,
+        "net_saving": -2268.937120000006
+      },
+      {
+        "eur_month": 3.6,
+        "net_saving": -4212.937120000006
+      }
+    ],
+    "final_conclusion": "Robusta en coste horario15–35€/h, coste de episodio0,5–3×base y cuota mensual0–3,60€. Umbrales teóricos: instalación38,95€, conductor46,34€/h o episodios7,81×base. Políticas fijas; no son ofertas de mercado."
   }
 }

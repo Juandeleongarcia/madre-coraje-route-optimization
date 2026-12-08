@@ -73,5 +73,6 @@ def sensitivity(annual):
       'residual_at_break_even':delta-90*(21.6+pstar/5),'fixed_policy':True,
       'price_grid':[{'price':float(p),'net_saving':delta-90*(21.6+p/5)} for p in np.linspace(0,max(330,pstar*1.15),41)],
       'interpretation':('Cruce positivo en el precio de instalación.' if pstar>=0 else 'Precio de instalación negativo: ni instalación gratis cubre el recurrente.'),
-      'reasonable_price_crossing':0<=pstar<=330,
+      'reasonable_price_crossing':82.5<=pstar<=247.5,
+      'moderate_change_definition':'Precio ±50% del base; definición de exploración, no cotización de mercado',
       'limitations':'Sensibilidad contable a políticas fijas. El coste del sensor no altera la ruta una vez instalado; sí la elección de conjunto. Costes de episodio exigirían reoptimizar políticas para una nueva recomendación.'}

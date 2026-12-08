@@ -1,9 +1,9 @@
-# Material docente y preparación para GitHub
+# Publicación y atribuciones
 
-En los materiales inspeccionados no hay archivo LICENSE ni otra autorización explícita de publicación pública de los CSV, PDF o README de la plantilla. No se presume tal permiso por haberlos recibido desde GitHub.
+Repositorio del equipo: https://github.com/Juandeleongarcia/madre-coraje-route-optimization
 
-Los cuatro CSV y el PDF permanecen localmente, con sus SHA256, para el uso académico solicitado. El README docente se conserva con enlaces relativos adaptados. `.gitignore` excluye estos materiales del commit preparado para una futura publicación. No se ha creado un remoto ni hecho push. Antes de compartirlos fuera del contexto autorizado debe confirmarse el permiso del titular; no se presupone que un repositorio privado autorice toda redistribución.
+Aplicación HTML: https://juandeleongarcia.github.io/madre-coraje-route-optimization/
 
-El ZIP técnico es una copia local para el usuario y la entrega académica privada solicitada, no una publicación online. Incluye entradas necesarias para reproducir, código, resultados, documentación y bibliotecas de navegador con sus licencias. No incluye `.git`, `.venv`, cachés ni la plantilla de PowerPoint. El usuario conserva control sobre su distribución.
+El enunciado, cuatro CSV y README docente proceden de la plantilla original facilitada por la profesora. No se encontró licencia explícita de republicación pública. Se conservan localmente con hashes y quedan excluidos de Git. Los resultados docentes son sintéticos, sin datos personales ni credenciales detectados. La publicación autorizada incluye código propio y resultados necesarios para evaluar y visualizar el proyecto. El workflow sube exclusivamente frontend a Pages, con licencias de Leaflet/Plotly conservadas.
 
-El código y resultados propios se han separado de los originales. Un futuro clon sin las entradas excluidas puede abrir la demo con resultados incluidos; para regenerar debe recibir los cuatro CSV/PDF originales por el canal docente autorizado. No incluir credenciales o archivos personales.
+El ZIP académico privado incluye originales para reproducir, sin conceder una autorización de redistribución pública de esos materiales. El PowerPoint original UAX queda fuera del repositorio y no se modifica. La presentación elaborada sobre la plantilla se entrega por separado para la exposición.

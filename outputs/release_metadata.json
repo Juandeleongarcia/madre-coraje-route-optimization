@@ -1,0 +1,37 @@
+{
+  "repo": "https://github.com/Juandeleongarcia/madre-coraje-route-optimization",
+  "web": "https://juandeleongarcia.github.io/madre-coraje-route-optimization/",
+  "removed": [
+    ".pytest_cache",
+    "src\\madre_coraje\\__pycache__",
+    "tests\\__pycache__",
+    "outputs/pipeline.log",
+    "outputs/revision_pdf.txt",
+    "outputs/delivery_result.txt",
+    "outputs/risk_sensitivity_progress.json",
+    "outputs/capacity_sensitivity_progress.json",
+    "outputs/annual/progress.json",
+    "outputs/frontend/browser_smoke_console.txt",
+    "outputs/frontend/smoke_log.txt",
+    "tools/finalize_delivery.py"
+  ],
+  "team": [
+    "Juan de León",
+    "Juan Hevia",
+    "Alejandro Déniz"
+  ],
+  "slides": 9,
+  "speech_seconds": 600,
+  "speech_distribution_seconds": [
+    150,
+    210,
+    240
+  ],
+  "original_hashes": {
+    "data/raw/contenedores.csv": true,
+    "data/raw/historico_recogidas.csv": true,
+    "data/raw/lecturas_sensores.csv": true,
+    "data/raw/matriz_distancias.csv": true,
+    "docs/assignment/ENUNCIADO.pdf": true
+  }
+}

@@ -43,3 +43,21 @@ La instalación tendría que bajar aproximadamente un 76.4% desde165€ para el 
 Sensibilidad de riesgo con reoptimización: No se observa cambio de decisión en factores 0,25–2 de la α interna; no se inventa un equilibrio.. Una semilla exploratoria, no intervalo estadístico del umbral.
 
 Sensibilidad de capacidad con reoptimización: No se observa cambio de decisión entre 880 y 1400 kg TEX (4–6 reservas completas por viaje).. Capacidad robusta produce saltos discretos al cambiar el número de contenedores por viaje. Evidencia completa en outputs/risk_sensitivity.json y outputs/capacity_sensitivity.json; no interpolar discontinuidades.
+
+
+## Auditoría final de sensibilidad
+
+Robusta en coste horario15–35€/h, coste de episodio0,5–3×base y cuota mensual0–3,60€. Umbrales teóricos: instalación38,95€, conductor46,34€/h o episodios7,81×base. Políticas fijas; no son ofertas de mercado. Los análisis reoptimizados de riesgo/capacidad previos permanecen válidos. No se reentrena ni resimula sin motivo.
+
+
+## Sensorización parcial: respuesta concreta
+
+Si se decidiera un piloto por motivos de servicio, no de rentabilidad demostrada, priorizaríamos: ACE-014, TEX-008, TEX-059, TEX-007, TEX-040, TEX-044, ACE-019, ACE-029, ACE-022, TEX-020. El score es λ·[p(1−p)+0,05]·(sd_tasa·h)/C: combina coste de error, riesgo e incertidumbre. No contiene lecturas usadas para entrenar S2 ni certifica optimalidad global de instalación. Se evaluaron conjuntos anidados de10/30/60/90 con demanda común; ninguno supera a0sensores en coste total. La información compartida por rutas impide interpretar el score como ahorro marginal independiente.
+
+|Sensores|Coste anual simulado €|
+|---|---:|
+|0|19330.92|
+|10|19611.08|
+|30|19991.43|
+|60|20810.13|
+|90|21599.86|

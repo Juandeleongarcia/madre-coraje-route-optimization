@@ -130,13 +130,13 @@ Documentos de método: **A**=[Auditoría](RESUMEN_EJECUTIVO.md), **M**=[Diseño 
 | Q5.13 | README explica supuestos | PDF p.5, README | O | M§1, P§5 | Reloj, censura, costes, distancias, simulación | Checklist de supuestos | Resultados con hipótesis escondidas | Cumplido | frontend; outputs/frontend/browser_smoke.json; README |
 | Q5.14 | Mostrar conductor y delegada | PDF p.5, P5 | O | P§6 | Hoja operativa y vista dirección | Demo de dos necesidades | Pantalla solo técnica | Cumplido | frontend; outputs/frontend/browser_smoke.json; README |
 | Q5.15 | Explicar adaptación a 20 naves/1.512 contenedores | PDF p.5, P5 | O | P§6 | Arquitectura por depósito | Limitaciones y datos necesarios | Prometer escalado sin rediseño/benchmark | Cumplido | frontend; outputs/frontend/browser_smoke.json; README |
-| Q5.16 | Exposición total 10 minutos | PDF p.1 y p.5, exposición | O | P§8 | Preparación en fase 3 | Ensayo cronometrado futuro | Sobrepasar duración | Pendiente de Fase 3 | frontend; outputs/frontend/browser_smoke.json; README |
-| Q5.17 | Unos 3 minutos de demostración, resto justificación | PDF p.5, exposición | O | P§6 | Flujo de cuatro secciones | Ensayo offline fase 3 | Demo ocupa toda defensa | Pendiente de Fase 3 | frontend; outputs/frontend/browser_smoke.json; README |
+| Q5.16 | Exposición total 10 minutos | PDF p.1 y p.5, exposición | O | P§8 | Preparación en fase 3 | Ensayo cronometrado futuro | Sobrepasar duración | Cumplido documentalmente; ensayo humano pendiente | frontend; outputs/frontend/browser_smoke.json; README |
+| Q5.17 | Unos 3 minutos de demostración, resto justificación | PDF p.5, exposición | O | P§6 | Flujo de cuatro secciones | Ensayo offline fase 3 | Demo ocupa toda defensa | Cumplido documentalmente; ensayo humano pendiente | frontend; outputs/frontend/browser_smoke.json; README |
 
 ## Pregunta 6 — sensibilidad
 
 | ID | Requisito individual | Fuente, página y apartado | Carácter | Método | Resultado exigible | Comprobación | Error penalizable | Estado fase 2 | Evidencia real |
-| Q6.01 | Parámetro con cambio razonable que cambie decisión | PDF p.6, P6 | O | M§8 | Curva económica y rango | Existe cruce en rango justificado o alternativa | Elegir parámetro sin cambio y ocultarlo | Parcialmente cumplido | outputs/sensitivity.json; risk_sensitivity.json; capacity_sensitivity.json |
+| Q6.01 | Parámetro con cambio razonable que cambie decisión | PDF p.6, P6 | O | M§8 | Curva económica y rango | Existe cruce en rango justificado o alternativa | Elegir parámetro sin cambio y ocultarlo | Cumplido (robustez y umbrales explícitos) | outputs/sensitivity.json; risk_sensitivity.json; capacity_sensitivity.json |
 | Q6.02 | Valor preciso del cambio | PDF p.6, P6 | O | M§8 | p* analítico o intervalo si salto | Sustitución/residuo/semillas | Precisión falsa de gráfico/reoptimización | Cumplido | outputs/sensitivity.json; risk_sensitivity.json; capacity_sensitivity.json |
 
 ## Condiciones adicionales del usuario y control de fase
@@ -189,3 +189,8 @@ La tabla conserva las126filas de la auditoría y añade evidencia. Las descripci
 Q6.01 es parcial de forma deliberada: hay equilibrio numérico y gráfica, pero requiere una reducción grande del precio instalado. No se halló un cambio en el riesgo o capacidad explorados y no se presume una oferta real de sensores a39€. Se ofrece el umbral contable de coste horario y no se afirma que un cambio pequeño/moderado esté demostrado. Esto es una limitación académica del requisito, no un número pendiente de calcular. X01 es parcial por no realizar bootstrap de parámetros completo; sí réplicas emparejadas y estrés. Las opciones P3 no son requisitos del profesor.
 
 Datos/PDF/README docente permanecen locales; no existe autorización explícita encontrada de republicación pública y se excluyen del commit para ese fin. La plantilla UAX está fuera del repositorio y no se modifica.
+
+
+## Cierre final solicitado
+
+Q6.01: revisado conforme a la instrucción final que admite robustez en los rangos moderados y umbral teórico si no aparece un cruce. No se fuerza un cambio moderado inexistente. Exposición de tres personas según instrucción del equipo, aunque el enunciado menciona dos. Se entregan9diapositivas y guion de10min; falta únicamente el ensayo humano, que no puede acreditarse por contar palabras. X01 sigue parcial como mejora opcional: no hay bootstrap paramétrico completo.

@@ -1,68 +1,70 @@
-# Madre Coraje · operaciones y logística inversa
+# Madre Coraje: optimización de rutas de recogida
 
-Proyecto académico UAX. Planifica recogidas de textil y aceite con sensores o con estimación estadística, compara costes y presenta resultados en una aplicación HTML local. Los datos son sintéticos docentes; no es una aplicación oficial de la Fundación.
+**Universidad Alfonso X el Sabio — 4.º de Ingeniería Matemática**  
+Módulo: Rutas de recogida y logística inversa.  
+**Equipo:** Juan de León, Juan Hevia y Alejandro Déniz.
+
+[Aplicación HTML](https://juandeleongarcia.github.io/madre-coraje-route-optimization/) · [Matemáticas](docs/DOCUMENTACION_MATEMATICA.md) · [Seis respuestas](docs/RESPUESTAS_ENUNCIADO.md) · [Estado definitivo](FINAL_STATUS.md)
+
+Proyecto académico sobre una red sintética docente de 60 contenedores textiles y 30 de aceite en Jerez. Compara recogidas con sensores y estimación estadística sin sensores, con capacidad, ventanas horarias y viajes consecutivos de un único vehículo por residuo.
+
+![Operaciones y rutas](outputs/frontend/operaciones.png)
+
+## Metodología y resultados
+
+Diagnóstico **observado en 2025**: 1.395 visitas textiles y 383 de aceite, con 274 y 68 desbordamientos. Los kilómetros son **reconstruidos** con visitas registradas y matriz original, sin reaplicar 1,35.
+
+Predicción Gamma censurada, pooling y ruido de báscula. Selección en tres folds temporales internos, entrenamiento hasta 31/08/2026 y 427 visitas holdout. Se conserva el baseline operativo seleccionado internamente, aunque el avanzado mejore después en holdout.
+
+| MAE en holdout, proxy físico no censurado | Textil | Aceite |
+|---|---:|---:|
+| Baseline censurado | 23,98 kg | 9,55 kg |
+| Gamma estacional | 21,04 kg | 5,62 kg |
+
+El operativo anticipa 88/91 episodios observados en visitas, con 74 falsas alarmas: recall 96,70%, precisión 54,32% y F1 69,57%. No se conoce el instante exacto del primer desborde. Cuatro planes del 23/11/2026 pasan validador independiente. La heurística reserva capacidad completa y no certifica optimalidad global.
+
+**Año tipo simulado:** 19.330,92 € sin sensores frente a 21.599,86 € con 90 sensores, incluido CAE de 4.914 €. Se recomienda no instalarlos bajo el escenario central. Los conjuntos parciales evaluados tampoco mejoran el coste sin sensores. Precio teórico de equilibrio 38,95 €/sensor, reducción exigente del 76,4%. Umbrales contables alternativos: 46,34 €/h conductor o 7,81 veces el coste de episodio. La decisión resiste los rangos moderados analizados.
 
 ## Abrir la aplicación
 
-Con Python 3.13 instalado, **doble clic en `iniciar_app.bat`** o:
+La web es **HTML5/CSS3/JavaScript estático** con JSON/CSV precalculados, sin Python en el navegador.
+
+Alternativa local con Python instalado: doble clic en `iniciar_app.bat` o desde esta carpeta:
 
 ```powershell
 python serve.py
 ```
 
-Se abre el navegador en `http://127.0.0.1:8765/` (siguiente puerto libre si está ocupado). Solo se sirve `frontend/`, en loopback. `Ctrl+C` cierra. Los resultados están incluidos: abrir la interfaz no entrena, no instala ni requiere Internet. No abrir `index.html` con `file://`.
+Abre `http://127.0.0.1:8765/` o el siguiente puerto libre. `Ctrl+C` cierra. Solo sirve `frontend/`. No entrena al abrir. Leaflet, Plotly y recursos locales permiten demo sin Internet. El mapa es geográfico esquemático, sin itinerarios por calles.
 
-## Instalación y reproducción completa
+## Instalar, reproducir y probar
 
-Desde **esta carpeta**, PowerShell en Windows:
+Python 3.13 de 64 bits es la versión comprobada. Para recalcular, incorporar los originales del canal docente, con SHA256 definidos en `config/original_hashes.json`.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 .\.venv\Scripts\python.exe -X utf8 main.py --all
 .\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe serve.py
 ```
 
-Python 3.13 de 64 bits es la versión comprobada. `requirements.txt` fija las dependencias directas; el lock incluye transitivas de la instalación probada. `pip check` comprueba compatibilidad. La instalación inicial necesita acceso al índice de paquetes; **la demo posterior funciona sin red**.
+`--all` ajusta, valida, calcula rutas y simula el año. `--s2-only` no abre sensores. `--cached` reutiliza exclusivamente el pickle propio. El test opcional `tests/browser_smoke.py` requiere Chrome y websocket-client. Hay 54 pruebas Python superadas y verificación real de Chrome local sin red externa.
 
-`main.py --all` es el único comando del pipeline: valida hashes, ajusta ambos modelos y folds temporales, produce cuatro rutas, congela S2 antes del contraste, reconstruye 2025, simula el año y exporta figuras, documentación y datos del front. `--replicas 3` es el valor principal. `--cached` reutiliza exclusivamente el pickle generado localmente por este código; no cargar pickles de procedencia desconocida. `--skip-annual` permite trabajar sobre el año ya calculado sin regenerarlo; el cierre se hace con `--all`. `--s2-only` ejecuta modelos y rutas S2 sin leer el archivo de sensores.
+## Estructura
 
-## Datos y publicación
-
-Se necesitan los cuatro CSV originales en `data/raw/` y el PDF docente en `docs/assignment/`. `config/original_hashes.json` fija sus SHA256 y el pipeline rechaza modificaciones. No sustituirlos por datos generados. El ZIP de entrega local incluye material para el uso académico privado solicitado.
-
-No se encontró una licencia explícita de republicación del material docente. Los originales se conservan **localmente**, pero `data/raw/`, el PDF y el README docente están excluidos del commit preparado para publicación. Un clon de ese commit necesitará recibir los originales por el canal docente autorizado antes de regenerar. No se ha hecho push ni creado un remoto. Ver [política de publicación](docs/PUBLICACION.md). El README docente se conserva en [docs/README_DOCENTE.md](docs/README_DOCENTE.md), con enlaces adaptados a su nueva ubicación.
-
-## Estructura y resultados
-
-| Ruta | Responsabilidad |
+| Ruta | Contenido |
 |---|---|
-| `src/madre_coraje/` | Contratos, Gamma/baseline, sensores, validación, rutas, simulación y economía |
-| `config/` | Parámetros de referencia y hashes inmutables |
-| `models/` | Parámetros y metadatos de modelos congelados |
-| `outputs/validation/` | Métricas y predicciones temporales, alertas y selección interna |
-| `outputs/planning/` | Cuatro planes, predicciones y sello de independencia S2 |
-| `outputs/route_sheets/` | Cuatro hojas CSV UTF-8 BOM con visitas, BASE/descargas y aplazados |
-| `outputs/annual/` | Año tipo, réplicas emparejadas, ranking y estrés |
-| `outputs/figures/` | PNG y SVG para la futura presentación |
-| `frontend/` | HTML/CSS/JS, Leaflet/Plotly locales con licencias y resultados precalculados |
-| `tests/` | Pruebas de contratos, censura, independencia, rutas y coherencia |
-| `FINAL_STATUS.md` | Cifras definitivas y estado real para preparar fase 3 |
+| `src/madre_coraje/` | Contratos, modelos, validación, rutas, economía y simulación |
+| `config/`, `models/` | Parámetros, hashes y modelos congelados |
+| `outputs/` | Métricas, rutas, hojas, año simulado y figuras |
+| `frontend/` | Aplicación estática, resultados y bibliotecas con licencias |
+| `tests/` | Pruebas numéricas, de restricciones e independencia |
+| `docs/` | Matemáticas, seis respuestas, matriz y auditoría final |
 
-La documentación principal es [respuestas a las seis preguntas](docs/RESPUESTAS_ENUNCIADO.md), [matemáticas implementadas](docs/DOCUMENTACION_MATEMATICA.md), [resumen ejecutivo](docs/RESUMEN_EJECUTIVO.md) y [matriz de cumplimiento](docs/MATRIZ_REQUISITOS.md).
+## Origen y limitaciones
 
-## Supuestos y límites relevantes
+La profesora proporcionó la plantilla inicial `sim-madre-coraje-route-optimization-main`, los cuatro CSV y el PDF del caso UAX de noviembre de 2026. No se encontró autorización explícita de republicación pública de los originales: permanecen locales, excluidos de Git. Un clon puede visualizar resultados; para recalcular, incorporar archivos recibidos por canal docente. [Publicación y atribuciones](docs/PUBLICACION.md).
 
-- Entrenamiento hasta 31/08/2026; 427 visitas posteriores reservadas para holdout. Elegir baseline/Gamma y riesgo únicamente con tres folds internos. Si baseline gana selección, no cambiarlo porque Gamma mejore después en holdout.
-- Demanda latente Gamma no negativa; masa física `min(A,C)` y báscula ruidosa son distintas. Desbordado aporta supervivencia en C, no demanda exacta. Peso nulo conserva estado y vaciado.
-- Reloj diario histórico: vaciado a las 06:00 de su fecha como convención; no es hora observada ni se desplazan sensores para mejorar el contraste. ±4 puntos es precisión nominal, no cota garantizada.
-- Heurística de inserción/mejora local, sin certificado de optimalidad global. Reserva C completa por contenedor, máximo seis TEX/cuatro ACE por viaje; un vehículo y viajes consecutivos, servicio Centro acabado antes de 11:00 y retorno+descarga antes de 15:00.
-- Conductor: tiempo activo a 21 €/h; jornada completa pagada es alternativa contable separada. Descarga final incluida. Costes de episodios ocurridos antes de decidir se separan de episodios nuevos.
-- Km del histórico reconstruidos, no observados; distancias siempre de la matriz original, que ya incorpora 1,35. Líneas del mapa esquemáticas, sin calles ni teselas descargadas.
-- Año tipo simulado y emparejado, no operación anual observada. Generador Gamma estacional de train separado de creencias S2; estrés de shocks/fin de semana. Incertidumbre Monte Carlo no incluye todo error paramétrico/estructural. Contar un episodio hasta vaciado, no por día saturado.
-- Intervalos predictivos son condicionales de proceso; métricas de peso físico son contra proxy de báscula no censurado. Un único bar censurado, dos IDs nuevos sin train y calendario agregado limitan identificación. Ninguna conclusión causal o ahorro real garantizado.
+Los datos son sintéticos y no representan la operación real de la Fundación. Báscula, demanda latente y stock físico son distintos. El reloj histórico 06:00 es una convención. Los intervalos son condicionales, sin toda incertidumbre paramétrica. El año simulado usa demanda común y estados por política; su recomendación depende del generador. El ranking y las rutas heurísticas no son óptimos globales certificados.
 
-## Comprobación opcional del navegador
-
-`tests/browser_smoke.py` usa Chrome headless con perfil temporal, sin cuentas, y bloquea peticiones externas. Requiere `websocket-client` como dependencia opcional de desarrollo; no es necesaria para abrir la app. Genera evidencia en `outputs/frontend/`: cuatro combinaciones, navegación, CSV, consola, móvil y capturas. Los tests principales se ejecutan con pytest. La plantilla PowerPoint está fuera del repositorio y no se modifica en esta fase.
+Para escalar a 20 naves y 1.512 contenedores: partición por depósito/residuo, modelo jerárquico e integración de vaciados y tiempos reales. Esta instancia docente no acredita ese rendimiento operativo.

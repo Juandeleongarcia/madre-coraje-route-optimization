@@ -2,7 +2,7 @@
 
 Fuentes: **PDF** = las seis páginas de `Caso MADRE CORAJE.pdf` (idéntico al PDF del repositorio); **U** = solicitud adjunta del usuario; **R** = README original. Carácter: **O** obligatorio del profesor; **OU** obligatorio del usuario; **C** contexto que debe interpretarse correctamente; **P2/P3** mejora opcional, nunca sustituto de un requisito O.
 
-Documentos de método: **A**=[Auditoría](RESUMEN_EJECUTIVO.md), **M**=[Diseño matemático](DOCUMENTACION_MATEMATICA.md), **P**=[Plan](../README.md). Las referencias § identifican sus secciones. «Resultado» nombra el entregable que tendrá que existir en fase 2 o 3. **Estado actualizado: implementación ejecutada; consultar columnas de estado/evidencia y cierre de fase 2.** La última sección distingue la evidencia realmente ejecutada en fase 1.
+Documentos de método: **A**=[Auditoría](RESUMEN_EJECUTIVO.md), **M**=[Diseño matemático](DOCUMENTACION_MATEMATICA.md), **P**=[Plan](../README.md). Las referencias § identifican sus secciones. «Resultado» nombra el entregable que tendrá que existir en fase 2 o 3. **Estado actualizado: entrega final; consultar cierre final y AUDITORIA_FINAL.md. Las columnas de fase 2 conservan trazabilidad histórica.** La última sección distingue la evidencia realmente ejecutada en fase 1.
 
 ## Contexto y datos
 
@@ -10,7 +10,7 @@ Documentos de método: **A**=[Auditoría](RESUMEN_EJECUTIVO.md), **M**=[Diseño 
 |---|---|---|---|---|---|---|---|---|---|
 | C01 | Entender finalidad social, reciclaje/ropa y aceite | PDF p.1–2, Madre Coraje/contexto | C | A§2 | Contexto breve fiel al caso | Cotejar documento | Confundir objetivo con beneficio comercial inventado | Cumplido | outputs/qa_report.json; tests; docs; config/original_hashes.json |
 | C02 | Separar red ficticia de cifras reales 20 naves/1.512 puntos | PDF p.1–2, tablas/problema | C/O | A§1–2, P§6 | Datos docentes rotulados y propuesta de escala | Revisar etiquetas y respuesta 5 | Presentar CSV como datos reales de la entidad | Cumplido | outputs/qa_report.json; tests; docs; config/original_hashes.json |
-| C03 | Equipo de dos, una semana, código el día de exposición | PDF p.1, introducción | O | P§8 | Entrega ejecutable y reparto defendible | Lista de entrega | Sustituir código por memoria | Pendiente de Fase 3 | outputs/qa_report.json; tests; docs; config/original_hashes.json |
+| C03 | Equipo de dos, una semana, código el día de exposición | PDF p.1, introducción | O | P§8 | Entrega ejecutable y reparto defendible | Lista de entrega | Sustituir código por memoria | Cumplido en preparación; equipo de tres por instrucción final | outputs/release_metadata.json; FINAL_STATUS.md; tests; docs; config/original_hashes.json |
 | D01 | 60 TEX, 30 ACE, una BASE en Guadalcacín | PDF p.2–3, red/ficheros | O | A§4, P§7 | Inventario validado | Conteo y joins | Contar BASE como contenedor | Cumplido | outputs/qa_report.json; tests; docs; config/original_hashes.json |
 | D02 | 14 barrios y características de ubicación/coordenadas | PDF p.2–3, red/inventario | O | A§4, M§4 | Tabla de red y features justificadas | Cardinalidades y mapa | Inventar barrios o inferir tasas de ubicación sin muestra | Cumplido | outputs/qa_report.json; tests; docs; config/original_hashes.json |
 | D03 | Capacidad y zona/sector/alta por contenedor | PDF p.3, ficheros | O | A§4, P§4 | Contrato de inventario | Nulos BASE frente a activos | Imputar sector/capacidad de BASE | Cumplido | outputs/qa_report.json; tests; docs; config/original_hashes.json |
@@ -182,7 +182,7 @@ Estas condiciones no se atribuyen al profesor. Se añaden para que el proyecto p
 
 Revisión de cobertura: Q1.01–08 responde diagnóstico; Q2.01–12 sensores/formulación; Q3.01–17 predicción/validación/rutas; Q4.01–09 economía y sensor parcial; Q5.01–17 producto/entrega/exposición; Q6.01–02 sensibilidad. Los parámetros O01–O19 y las condiciones D01–D14 son transversales. Ninguna mejora opcional compensa dejar un requisito O sin resultado.
 
-## Cierre de fase 2
+## Antecedente histórico: cierre de fase 2 (sustituido por el cierre final)
 
 La tabla conserva las126filas de la auditoría y añade evidencia. Las descripciones de fase1 se conservan como origen histórico; el estado de fase2 prevalece en las columnas nuevas. Reporte de pytest y navegador real en outputs/qa_report.json. Código, cuatro rutas, validación, economía anual, app y descargas ejecutados. C03/Q5.16–17 requieren exposición/ensayo en fase3; la aplicación y flujo de demo ya existen.
 
@@ -193,4 +193,4 @@ Datos/PDF/README docente permanecen locales; no existe autorización explícita 
 
 ## Cierre final solicitado
 
-Q6.01: revisado conforme a la instrucción final que admite robustez en los rangos moderados y umbral teórico si no aparece un cruce. No se fuerza un cambio moderado inexistente. Exposición de tres personas según instrucción del equipo, aunque el enunciado menciona dos. Se entregan9diapositivas y guion de10min; falta únicamente el ensayo humano, que no puede acreditarse por contar palabras. X01 sigue parcial como mejora opcional: no hay bootstrap paramétrico completo.
+Q6.01: revisado conforme a la instrucción final que admite robustez en los rangos moderados y umbral teórico si no aparece un cruce. No se fuerza un cambio moderado inexistente. Exposición de tres personas según instrucción del equipo, aunque el enunciado menciona dos. Se entregan 9 diapositivas y guion de 10 min; falta únicamente el ensayo humano, que no puede acreditarse por contar palabras. X01 sigue parcial como mejora opcional: no hay bootstrap paramétrico completo.

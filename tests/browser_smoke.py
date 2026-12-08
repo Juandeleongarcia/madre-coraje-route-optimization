@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -32,6 +33,9 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 def run():
+    global OUT
+    parser=argparse.ArgumentParser();parser.add_argument('--url');args=parser.parse_args()
+    if args.url:OUT=ROOT/'outputs/frontend_online'
     if not CHROME.exists():
         raise SystemExit("Chrome not found; supply a local executable in CHROME.")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -41,13 +45,13 @@ def run():
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(ROOT / "frontend")))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
-    url = f"http://127.0.0.1:{server.server_port}/"
+    url = args.url or f"http://127.0.0.1:{server.server_port}/"
     with tempfile.TemporaryDirectory(prefix="madre-coraje-chrome-") as profile:
         # Port zero selects a free debugging port. Chrome writes it into profile.
         process = subprocess.Popen([str(CHROME), "--headless=new", "--no-first-run",
             "--disable-background-networking", "--disable-extensions", "--disable-sync",
             "--remote-debugging-port=0", "--remote-allow-origins=*",
-            "--proxy-server=http://127.0.0.1:9", "--proxy-bypass-list=127.0.0.1;localhost",
+            "--proxy-server=http://127.0.0.1:9", "--proxy-bypass-list=127.0.0.1;localhost;juandeleongarcia.github.io",
             f"--user-data-dir={profile}", "about:blank"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         ws = None
         try:

@@ -224,4 +224,7 @@ Para solo visualizar con resultados incluidos: doble clic en iniciar_app.bat (o 
 
 Censura frente a demanda exacta; ruido de báscula frente a stock; suma de medias diarias reales; elección baseline sin mirar holdout; qué etiqueta anticipan las alertas; priorización por horizonte y no solo porcentaje; reserva robusta y coste conservador; un vehículo y viajes secuenciales; episodios nuevos frente a costes hundidos; año común simulado y posibles sesgos de generador; CAE frente a flujo de payback; sensibilidad contable frente a reoptimización. No hay incertidumbre paramétrica completa, identificación causal de eventos ni certificado global de rutas/sensores. El reloj histórico no tiene hora observada. La recomendación puede cambiar con el generador/costes. La matriz de cumplimiento de126requisitos distingue fase3 y opcionales. No contiene guion de exposición.
 """
-    (root/'FINAL_STATUS.md').write_text(status+sensitivity_extra,encoding='utf-8')
+    # El cierre editorial final contiene evidencias externas al pipeline numérico.
+    # Se conserva después de la publicación; las cifras recalculadas siguen en outputs.
+    if not (root/'outputs/release_metadata.json').exists():
+        (root/'FINAL_STATUS.md').write_text(status+sensitivity_extra,encoding='utf-8')

@@ -33,5 +33,60 @@
     "data/raw/lecturas_sensores.csv": true,
     "data/raw/matriz_distancias.csv": true,
     "docs/assignment/ENUNCIADO.pdf": true
-  }
+  },
+  "status": "FINAL",
+  "documents": {
+    "Madre_Coraje_Presentacion_Final.pdf": {
+      "pages": 9,
+      "team_names": true,
+      "hyperlinks": [
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "http://www.uax.com/",
+        "https://juandeleongarcia.github.io/madre-coraje-route-optimization/",
+        "https://github.com/Juandeleongarcia/madre-coraje-route-optimization"
+      ],
+      "visual_review": "todas las páginas renderizadas e inspeccionadas"
+    },
+    "Madre_Coraje_Guion_10_Minutos.pdf": {
+      "pages": 6,
+      "team_names": true,
+      "hyperlinks": [
+        "https://juandeleongarcia.github.io/madre-coraje-route-optimization/",
+        "https://github.com/Juandeleongarcia/madre-coraje-route-optimization"
+      ],
+      "visual_review": "todas las páginas renderizadas e inspeccionadas"
+    },
+    "Madre_Coraje_Preguntas_Defensa.pdf": {
+      "pages": 2,
+      "team_names": true,
+      "hyperlinks": [],
+      "visual_review": "todas las páginas renderizadas e inspeccionadas"
+    },
+    "Madre_Coraje_Enlaces.pdf": {
+      "pages": 1,
+      "team_names": true,
+      "hyperlinks": [
+        "https://github.com/Juandeleongarcia/madre-coraje-route-optimization",
+        "https://juandeleongarcia.github.io/madre-coraje-route-optimization/"
+      ],
+      "visual_review": "todas las páginas renderizadas e inspeccionadas"
+    },
+    "pptx": {
+      "slides": 9,
+      "editable_native_tables": 6,
+      "speaker_notes": 9,
+      "official_template_preserved": true
+    }
+  },
+  "local_browser": "PASS",
+  "online_browser": "PASS",
+  "pytest": 54,
+  "rehearsal": "Guion temporizado; ensayo humano por realizar",
+  "technical_archive": "Madre_Coraje_Proyecto_Final.zip"
 }

@@ -1,6 +1,6 @@
 {
   "browser": "Chrome headless, fresh temporary profile",
-  "url": "http://127.0.0.1:55750/",
+  "url": "http://127.0.0.1:62818/",
   "external_network": "blocked by local non-listening proxy",
   "checks": {
     "four_selectors_map_table_kpi_downloads": true,
@@ -191,6 +191,6 @@
   "console_errors": [],
   "external_http_requests": [],
   "result": "PASS",
-  "app_sha256": "b4613a14c6f2bff22f7d15a0a147d0e5918e41d9ac0fb29cd534bc7ffe2ca346",
+  "app_sha256": "32eb33fe555e6ff527bac1d23c3605246e9ed334f3f48bc5f7f7822ede160794",
   "js_sha256": "45b287df71d6830d62a5cf9a07dde445cff9e4df371b23084ae4ac3883e9953c"
 }

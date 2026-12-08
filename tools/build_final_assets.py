@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,re
 from docx import Document
-from docx.shared import Inches,Pt
+from docx.shared import Inches,Pt,RGBColor
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT.parent/'entrega_final';OUT.mkdir(exist_ok=True)
@@ -83,6 +83,12 @@ def document(title):
  d=Document();sec=d.sections[0];sec.page_height=Inches(11.7);sec.page_width=Inches(8.3)
  for name in ['Normal','Title','Heading 1','Heading 2']:
   style=d.styles[name];style.font.name='Times New Roman';style.font.size=Pt(12 if name=='Normal' else 17 if name=='Title' else 14)
+  style.font.color.rgb=RGBColor(0,0,0)
+  rfonts=style.element.find(qn('w:rPr')).find(qn('w:rFonts'))
+  if rfonts is not None:
+   for attr in list(rfonts.attrib):
+    if 'Theme' in attr or 'theme' in attr:del rfonts.attrib[attr]
+  for border in style.element.xpath('./w:pPr/w:pBdr'):border.getparent().remove(border)
  d.styles['Normal'].paragraph_format.space_after=Pt(6)
  d.add_heading(title,0);d.add_paragraph('Universidad Alfonso X el Sabio\n4.º de Ingeniería Matemática\n'+', '.join(NAMES))
  foot=sec.footer.paragraphs[0];foot.text='Madre Coraje — material de preparación oral';return d
@@ -98,8 +104,12 @@ def main():
  d.add_paragraph('Objetivo:7min de explicación y3min de demostración. Ritmo previsto130–145palabras/minuto en explicación; la demo reserva tiempo para pulsaciones y desplazamientos. Ensayar con cronómetro: el cálculo de palabras no acredita un ensayo real.')
  last=None
  for who,slide,start,end,text,action in BLOCKS:
-  if who!=last:d.add_page_break();d.add_heading(who,1);last=who
-  d.add_heading(f'Diapositiva {slide} — {start} a {end}',2);d.add_paragraph(text);d.add_paragraph('Acción: '+action)
+  if who!=last:
+   if last is not None:d.add_page_break()
+   d.add_heading(who,1);last=who
+  d.add_heading(f'Diapositiva {slide} — {start} a {end}',2)
+  p=d.add_paragraph(text);p.paragraph_format.keep_together=True;p.paragraph_format.keep_with_next=True
+  d.add_paragraph('Acción: '+action).paragraph_format.keep_together=True
  d.add_heading('Diapositiva9 — demostración de07:00a10:00',2)
  for start,end,action,text in DEMO:d.add_heading(start+'–'+end,2);d.add_paragraph('Acción: '+action);d.add_paragraph(text)
  d.add_heading('Apertura y alternativa local',1);link(d,'Aplicación HTML',WEB);link(d,'Repositorio',REPO)
@@ -107,11 +117,21 @@ def main():
  def normalize(doc):
   for p in doc.paragraphs:
    for r in p.runs:
+    if not r.text:continue
     r.text=re.sub(r'(?<=\d)(?=[A-Za-zÁÉÍÓÚáéíóú])',' ',r.text)
     r.text=re.sub(r'(?<=[a-záéíóú])(?=\d)',' ',r.text)
     r.text=re.sub(r'(?<=[€%])(?=[A-Za-z])',' ',r.text)
+  for tab in doc.tables:
+   for row in tab.rows:
+    for cell in row.cells:
+     for p in cell.paragraphs:
+      for r in p.runs:r.text=re.sub(r'(?<=\d)(?=[A-Za-zÁÉÍÓÚáéíóú])',' ',r.text)
  normalize(d);d.save(OUT/'Madre_Coraje_Guion_10_Minutos.docx')
  q=document('Madre Coraje: preguntas de defensa')
+ q.styles['Normal'].paragraph_format.space_after=Pt(3)
+ q.styles['Heading 2'].paragraph_format.space_before=Pt(8)
+ q.styles['Heading 2'].paragraph_format.space_after=Pt(3)
+ q.styles['Heading 2'].font.size=Pt(13)
  for i,(question,answer) in enumerate(QUESTIONS,1):q.add_heading(f'{i}. {question}',2);q.add_paragraph(answer)
  normalize(q);q.save(WORK/'preguntas.docx')
  e=document('Madre Coraje: acceso al proyecto');link(e,'Repositorio GitHub',REPO);link(e,'Aplicación HTML publicada',WEB)

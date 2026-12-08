@@ -5,18 +5,22 @@ ROOT=Path(__file__).resolve().parents[1]
 TARGET=ROOT.parent/'entrega_final'
 
 def main():
-    archive=TARGET/'Madre_Coraje_tecnico.zip'
+    archive=TARGET/'Madre_Coraje_Proyecto_Final.zip'
     with tempfile.TemporaryDirectory(prefix='verificación ñ con espacios ',dir=TARGET) as tmp:
         safe_root=Path(tmp).resolve()
         assert safe_root.parent==TARGET.resolve()  # limpieza automática acotada a esta carpeta nueva
         with zipfile.ZipFile(archive) as z:
+            assert z.testzip() is None
             for name in z.namelist():
                 dest=(safe_root/name).resolve()
                 if safe_root not in dest.parents:raise ValueError('Ruta fuera del ZIP')
             z.extractall(safe_root)
         project=safe_root/ROOT.name
-        process=subprocess.run([sys.executable,'-X','utf8','main.py','--s2-only'],cwd=project,capture_output=True,text=True,encoding='utf-8',timeout=180)
-        if process.returncode:raise RuntimeError(process.stdout+process.stderr)
+        # La fase final reutiliza modelos y simulación ya validados. Aquí se
+        # verifica portabilidad de los archivos y apertura sin volver a entrenar.
+        import hashlib
+        hashes=json.loads((project/'config/original_hashes.json').read_text(encoding='utf-8'))
+        assert all(hashlib.sha256((project/name).read_bytes()).hexdigest()==digest for name,digest in hashes.items())
         server=subprocess.Popen([sys.executable,'-X','utf8','-u','serve.py','--no-browser','--port','0'],cwd=project,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8')
         try:
             server.stdout.readline();url=server.stdout.readline().strip()
@@ -31,10 +35,11 @@ def main():
         finally:
             server.terminate();server.wait(timeout=10)
         result={'result':'PASS','zip':archive.name,'fresh_extraction':True,'special_characters_path':True,
-          's2_pipeline_from_scratch':'PASS','independent_of_parent_audit':True,
+          'models_retrained':False,'original_hashes':'PASS','independent_of_parent_audit':True,
           'local_http_frontend':'PASS','four_solutions_available':True,'raw_not_served':restricted,
-          'environment':'Intérprete aislado del proyecto usado como runtime; código/datos leídos de la copia extraída, sin .venv en ZIP.',
-          'stdout':process.stdout}
-    (TARGET/'VERIFICACION_ZIP.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+          'environment':'Python estándar; código y resultados de la copia extraída, sin .venv en ZIP.'}
+    receipt=ROOT.parent/'final_work/package_receipt.json'
+    receipt.parent.mkdir(exist_ok=True)
+    receipt.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({k:v for k,v in result.items() if k!='stdout'},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

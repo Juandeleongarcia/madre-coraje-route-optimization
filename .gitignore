@@ -233,5 +233,7 @@ __marimo__/
 /data/raw/
 /docs/assignment/
 /docs/README_DOCENTE.md
-# La plantilla UAX pertenece a la fase 3 y queda fuera del repositorio
+# La plantilla UAX y la presentación se entregan fuera del repositorio
 *.pptx
+/outputs/online_smoke.txt
+/outputs/*_progress.json

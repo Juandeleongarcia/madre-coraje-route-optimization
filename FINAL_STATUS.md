@@ -1,10 +1,18 @@
-# FINAL_STATUS — fuente de cifras para fase 3
+# FINAL_STATUS — entrega final
 
-## Estado real
+Fecha de cierre: 8 de diciembre de 2026. Equipo: Juan de León, Juan Hevia y Alejandro Déniz (4.º de Ingeniería Matemática, UAX).
 
-Proyecto técnico implementado en la plantilla original. Arquitectura Python modular src/madre_coraje + resultados precalculados + HTML5/CSS3/JavaScript estático local, sin Streamlit/Gradio/Dash. Sensores aislados de entrenamiento/predicción S2. La plantilla UAX está fuera del repositorio y no se ha modificado; presentación y guion pendientes de fase3. Por instrucción posterior del usuario, la auditoría final y limpieza quedan para el siguiente prompt. Publicación en GitHub y estudio de GitHub Pages pertenecen a la fase4; no hay despliegue ni publicación remota. Las pruebas técnicas de implementación ejecutadas se detallan abajo y no sustituyen esa auditoría posterior.
+## Estado definitivo
 
-Modelo operativo: **baseline**. OOF interno: {'baseline': 20.23639598703884, 'gamma': 25.896360984007625}. Ambos modelos Gamma censurados con pooling; el avanzado tiene calendario integrado. Fórmulas y límites en docs/DOCUMENTACION_MATEMATICA.md. Estado de convergencia local en outputs/validation/metrics.json, no certificado de óptimo global.
+Implementación, auditoría técnica, limpieza acotada, presentación y publicación completadas. Aplicación íntegramente HTML5, CSS3 y JavaScript, con resultados precalculados por Python modular. Modelo operativo baseline elegido en validación temporal interna, sin seleccionar con el holdout. Los sensores no entrenan S2. La plantilla UAX y los originales docentes permanecen conservados; CSV/PDF/README docente excluidos del repositorio público. Solo frontend se despliega en Pages.
+
+- Repositorio: https://github.com/Juandeleongarcia/madre-coraje-route-optimization
+- Aplicación: https://juandeleongarcia.github.io/madre-coraje-route-optimization/
+- Presentación editable: ../entrega_final/Madre_Coraje_Presentacion_Final.pptx, 9 diapositivas; PDF de 9 páginas.
+- Guion íntegro: DOCX y PDF de 6 páginas; 7 minutos de explicación y 3 de demo.
+- Reparto: Juan de León 00:00–02:30; Juan Hevia 02:30–06:00; Alejandro Déniz 06:00–10:00.
+- Defensa: PDF con 20 preguntas, 2 páginas. Enlaces: PDF de 1 página.
+- Paquete académico privado: ../entrega_final/Madre_Coraje_Proyecto_Final.zip.
 
 ## Cifras definitivas calculadas
 
@@ -48,34 +56,39 @@ Precio de instalación de indiferencia **p*=38.9479 €/sensor**; cuota mensual 
 
 Figuras PNG y SVG: outputs/figures/01_diagnostico_2025; 02_estacionalidad_registrada; 03_error_validacion; 04_predicciones_holdout; 05_confusion_alertas; 06_costes_anuales_simulados; 07_equilibrio_sensor; 08_contraste_sensores (añadir extensión .png o .svg). Capturas del front en outputs/frontend cuando la verificación de navegador las haya generado. Cuatro hojas en outputs/route_sheets, rutas y sellos en outputs/planning. Fuente única del front: frontend/data/app.json idéntica numéricamente a outputs/results.json. Toda cifra de este documento procede del pipeline, no de constantes de presentación.
 
-## Verificación y entrega
+## Pruebas ejecutadas y evidencias
 
-Informe de QA realmente ejecutado: {"status": "PASS", "pytest_total": 54, "pytest_failures": 0, "browser": "PASS", "browser_external_requests": 0, "browser_js_exceptions": 0, "routes_valid": ["S2_TEX", "S2_ACE", "S1_TEX", "S1_ACE"], "original_hashes": {"data/raw/contenedores.csv": true, "data/raw/historico_recogidas.csv": true, "data/raw/lecturas_sensores.csv": true, "data/raw/matriz_distancias.csv": true, "docs/assignment/ENUNCIADO.pdf": true}, "s2_isolation": "CLI completo con acceso al sensor bloqueado, hashes invariantes; test_integration.py", "reproducibility": "Dos pipelines completos ejecutados; test CLI y semillas; no certificado de idénticos tiempos de ejecución", "pip_check": "No broken requirements found", "pending": ["Auditoría final y limpieza: siguiente prompt por instrucción del usuario", "GitHub y estudio de GitHub Pages: fase4, sin publicación actual", "Presentación/guion/ensayo: fase3", "Q6.01: cruce de precio teórico exigente; sin cambio moderado demostrado en riesgo/capacidad explorados", "Autorización de publicación pública de material docente no encontrada"], "requirements": {"Cumplido": 118, "Pendiente de Fase 3": 3, "Parcialmente cumplido": 2, "No aplicable (alcance sustituido/opcional)": 3}}
+54 pruebas Python superadas en 15,46 s; informe JUnit y salida en outputs/pytest.xml y outputs/pytest_result.txt. Cuatro rutas comprobadas por validador independiente y cinco hashes originales intactos, en outputs/final_audit.json. Pruebas reales de Chrome local sin red externa y en Pages: cuatro combinaciones escenario/residuo, navegación, mapa, KPIs, gráficos, cuatro descargas CSV, impresión y ancho móvil; sin excepciones JavaScript. Evidencia en outputs/frontend/ y outputs/frontend_online/.
 
-Rutas: las cuatro pasan validador independiente en outputs/route_validation.json. Los tests del modelo/rutas/integración se ejecutan con pytest; resultado final en outputs/pytest_result.txt y qa_report.json. No interpretar pruebas sintéticas como generalización ni import como comprobación de solver.
+PPTX con 9 notas de ponente y 6 tablas nativas editables. Todos los documentos exportados mediante Office y todas sus páginas renderizadas e inspeccionadas; enlaces PDF comprobados. QA consolidado en outputs/qa_report.json. ZIP verificado mediante CRC, extracción nueva en ruta con espacios y ñ, hashes y apertura HTTP; recibo local en ../final_work/package_receipt.json. La fase final no repite entrenamiento ni simulación anual válidos de fase 2.
 
-Git: repositorio local en esta carpeta, rama main; consultar `git log -1 --oneline` y `git status --short` para estado actual. No hay push ni remoto modificado. Material docente sin licencia explícita encontrado: queda local y excluido del commit preparado para publicación; conservar sus archivos para reproducir. ZIP técnico privado en ../entrega_final/Madre_Coraje_tecnico.zip, solo después de comprobar inventario en informe de entrega. No se presupone permiso de publicación pública del material docente.
+## Cómo abrir exactamente la aplicación
 
-## Comandos exactos desde el proyecto
+Opción online: abrir https://juandeleongarcia.github.io/madre-coraje-route-optimization/
+
+Opción local: descomprimir Madre_Coraje_Proyecto_Final.zip; entrar en sim-madre-coraje-route-optimization-main y hacer doble clic en iniciar_app.bat. Requiere Python instalado; no requiere instalar paquetes ni entrenar para visualizar. Alternativa desde esa carpeta:
+
+```powershell
+python serve.py
+```
+
+Abrir http://127.0.0.1:8765/ (o el siguiente puerto libre que indique la consola). Ctrl+C cierra el servidor. Solo se sirve frontend/. Bibliotecas, resultados y mapa esquemático locales; demo disponible sin Internet. No abrir index.html con file://.
+
+Para reproducir el análisis completo con los originales incluidos únicamente en el ZIP privado:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 .\.venv\Scripts\python.exe -X utf8 main.py --all
 .\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe serve.py
 ```
 
-Para solo visualizar con resultados incluidos: doble clic en iniciar_app.bat (o `python serve.py`). El servidor solo necesita biblioteca estándar y sirve frontend en127.0.0.1. No se entrena al abrir. `--cached` reutiliza exclusivamente artefacto propio; ejecución reproducible completa no lo necesita. `--s2-only` no lee sensores. No abrir index.html con file://.
+Python 3.13 de 64 bits comprobado. Un clon público permite visualizar; para recalcular, recuperar los originales por el canal docente. --s2-only no abre sensores. Consultar git log -1 --oneline y git status --short para la revisión actual.
 
-## Qué defender y limitaciones
+## Requisitos pendientes y límites
 
-Censura frente a demanda exacta; ruido de báscula frente a stock; suma de medias diarias reales; elección baseline sin mirar holdout; qué etiqueta anticipan las alertas; priorización por horizonte y no solo porcentaje; reserva robusta y coste conservador; un vehículo y viajes secuenciales; episodios nuevos frente a costes hundidos; año común simulado y posibles sesgos de generador; CAE frente a flujo de payback; sensibilidad contable frente a reoptimización. No hay incertidumbre paramétrica completa, identificación causal de eventos ni certificado global de rutas/sensores. El reloj histórico no tiene hora observada. La recomendación puede cambiar con el generador/costes. La matriz de cumplimiento de126requisitos distingue fase3 y opcionales. No contiene guion de exposición.
+No queda ningún entregable obligatorio de esta fase pendiente. El ensayo humano con cronómetro debe realizarlo el equipo: los tiempos del guion son planificación, no un ensayo acreditado. X01 conserva la mejora opcional de bootstrap paramétrico completo como parcial.
 
-## Sensibilidad adicional y alcance del cambio
+La instrucción final admite demostrar robustez y explicitar un umbral teórico si no existe un cruce moderado. Q6.01 queda cubierto así: instalación 38,9479 €/sensor frente a 165 € (reducción 76,4%); conductor 46,3439 €/h o episodios 7,8068× base, con políticas fijas. No hay cambio en rangos moderados contables ni en la exploración reoptimizada de riesgo/capacidad. No se afirma una oferta comercial a ese precio ni que el cambio sea pequeño.
 
-La instalación tendría que bajar aproximadamente un 76.4% desde165€ para el cruce calculado: umbral teórico exigente, sin evidencia de oferta comercial a ese precio. La vida útil es5años; payback mayor que5no recupera dentro de esa vida útil. Coste horario de conductor de indiferencia contable: 46.34386761935734 €/h, manteniendo políticas. No es una cotización de mercado.
-
-Sensibilidad de riesgo con reoptimización: No se observa cambio de decisión en factores 0,25–2 de la α interna; no se inventa un equilibrio.. Una semilla exploratoria, no intervalo estadístico del umbral.
-
-Sensibilidad de capacidad con reoptimización: No se observa cambio de decisión entre 880 y 1400 kg TEX (4–6 reservas completas por viaje).. Capacidad robusta produce saltos discretos al cambiar el número de contenedores por viaje. Evidencia completa en outputs/risk_sensitivity.json y outputs/capacity_sensitivity.json; no interpolar discontinuidades.
+La simulación anual central tiene tres réplicas emparejadas y depende del generador. Intervalos condicionales sin toda incertidumbre de parámetros. Alertas anticipan la etiqueta observada en visita, no el inicio exacto de desborde. Ranking y rutas sin certificado global de optimalidad. Los kilómetros históricos son reconstruidos. El escalado propuesto a 20 naves y 1.512 puntos no es una prueba de rendimiento a esa escala. Material docente sintético; no describe operaciones reales de la Fundación.

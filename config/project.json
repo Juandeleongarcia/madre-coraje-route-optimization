@@ -1,0 +1,14 @@
+{
+  "seed": 20261123,
+  "target": "2026-11-23T06:00:00+01:00",
+  "cutoff": "2026-08-31",
+  "year_type": 2026,
+  "replicas": 3,
+  "warmup_days": 56,
+  "speed_kmh": 25,
+  "driver_eur_hour": 21,
+  "capacity_policy": "full_container_robust",
+  "TEX": {"capacity":1400,"container":220,"km_cost":0.42,"service":6,"unload":20,"overflow":30},
+  "ACE": {"capacity":600,"container":130,"km_cost":0.26,"service":4,"unload":15,"overflow":20},
+  "sensor": {"installation":165,"monthly":1.8,"life_years":5,"noise_pp":4,"missing_probability":0.02}
+}

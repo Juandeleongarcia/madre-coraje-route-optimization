@@ -1,0 +1,74 @@
+{
+  "completed": [
+    {
+      "factor": 0.25,
+      "alpha_tex": 0.007503711704809724,
+      "alpha_ace": 0.007071727963462008,
+      "operating_saving": 3550.276179999997,
+      "net_saving": -1363.723820000003,
+      "S2_operating_cost": 20992.553799999998,
+      "S1_operating_cost": 17442.27762,
+      "S2_episodes": 9,
+      "S1_episodes": 6,
+      "S2_kg_lost": 113.7871462782849,
+      "S1_kg_lost": 46.103507680287976,
+      "max_balance_error": 4.192770575173199e-10
+    },
+    {
+      "factor": 0.5,
+      "alpha_tex": 0.015007423409619448,
+      "alpha_ace": 0.014143455926924016,
+      "operating_saving": 2850.6660799999954,
+      "net_saving": -2063.3339200000046,
+      "S2_operating_cost": 19889.967239999998,
+      "S1_operating_cost": 17039.301160000003,
+      "S2_episodes": 16,
+      "S1_episodes": 13,
+      "S2_kg_lost": 213.86665596227422,
+      "S1_kg_lost": 66.35772490395334,
+      "max_balance_error": 2.1009327610954642e-10
+    },
+    {
+      "factor": 1.0,
+      "alpha_tex": 0.030014846819238897,
+      "alpha_ace": 0.028286911853848032,
+      "operating_saving": 2876.6812999999856,
+      "net_saving": -2037.3187000000144,
+      "S2_operating_cost": 19507.587679999997,
+      "S1_operating_cost": 16630.90638000001,
+      "S2_episodes": 39,
+      "S1_episodes": 20,
+      "S2_kg_lost": 615.3154283494277,
+      "S1_kg_lost": 163.86782970061765,
+      "max_balance_error": 1.002263161353767e-09
+    },
+    {
+      "factor": 1.5,
+      "alpha_tex": 0.045022270228858345,
+      "alpha_ace": 0.04243036778077205,
+      "operating_saving": 3124.277920000004,
+      "net_saving": -1789.722079999996,
+      "S2_operating_cost": 19487.522600000008,
+      "S1_operating_cost": 16363.244680000003,
+      "S2_episodes": 58,
+      "S1_episodes": 23,
+      "S2_kg_lost": 1124.0521010063776,
+      "S1_kg_lost": 185.95906546579317,
+      "max_balance_error": 4.083631210960448e-10
+    },
+    {
+      "factor": 2.0,
+      "alpha_tex": 0.060029693638477793,
+      "alpha_ace": 0.056573823707696064,
+      "operating_saving": 3232.350819999996,
+      "net_saving": -1681.649180000004,
+      "S2_operating_cost": 19638.45432,
+      "S1_operating_cost": 16406.103500000005,
+      "S2_episodes": 77,
+      "S1_episodes": 30,
+      "S2_kg_lost": 1457.8944909315235,
+      "S1_kg_lost": 249.50432694959196,
+      "max_balance_error": 1.1368683772161603e-10
+    }
+  ]
+}

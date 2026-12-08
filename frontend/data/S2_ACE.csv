@@ -1,0 +1,35 @@
+﻿viaje,evento,orden,id,barrio,hora,kg_esperados,motivo,fin_servicio
+1.0000,SALIDA BASE,0.0000,BASE,Guadalcacín,08:00:00,,,
+1.0000,RECOGIDA,1.0000,ACE-029,Estancia Barrera,08:11:30,88.9670,,08:15:30
+1.0000,RECOGIDA,2.0000,ACE-014,Picadueñas,08:21:47,106.3240,,08:25:47
+1.0000,RECOGIDA,3.0000,ACE-016,Hijuela de Lérida,08:32:33,126.3012,,08:36:33
+1.0000,RECOGIDA,4.0000,ACE-008,Santiago,08:44:50,73.2086,,08:48:50
+1.0000,RETORNO Y DESCARGA,5.0000,BASE,Guadalcacín,09:07:13,394.8008,,09:22:13
+2.0000,SALIDA BASE,0.0000,BASE,Guadalcacín,09:22:13,,,
+2.0000,RECOGIDA,1.0000,ACE-022,La Granja,09:31:58,78.4107,,09:35:58
+2.0000,RECOGIDA,2.0000,ACE-019,Chapín,09:39:50,83.9627,,09:43:50
+2.0000,RECOGIDA,3.0000,ACE-030,Guadalcacín,09:57:55,78.1626,,10:01:55
+2.0000,RETORNO Y DESCARGA,4.0000,BASE,Guadalcacín,10:03:08,240.5360,,10:18:08
+,APLAZADO,,ACE-001,Centro,,30.4083,riesgo_inferior_umbral,
+,APLAZADO,,ACE-002,Centro,,18.7762,riesgo_inferior_umbral,
+,APLAZADO,,ACE-003,Centro,,17.2291,riesgo_inferior_umbral,
+,APLAZADO,,ACE-004,Centro,,40.9121,riesgo_inferior_umbral,
+,APLAZADO,,ACE-005,Centro,,53.5311,riesgo_inferior_umbral,
+,APLAZADO,,ACE-006,San Miguel,,8.4520,riesgo_inferior_umbral,
+,APLAZADO,,ACE-007,San Miguel,,23.4664,riesgo_inferior_umbral,
+,APLAZADO,,ACE-009,Santiago,,61.1662,riesgo_inferior_umbral,
+,APLAZADO,,ACE-010,San Benito,,13.7893,riesgo_inferior_umbral,
+,APLAZADO,,ACE-011,San Benito,,12.3240,riesgo_inferior_umbral,
+,APLAZADO,,ACE-012,La Plata,,59.2969,riesgo_inferior_umbral,
+,APLAZADO,,ACE-013,La Plata,,67.6766,riesgo_inferior_umbral,
+,APLAZADO,,ACE-015,Picadueñas,,40.6848,riesgo_inferior_umbral,
+,APLAZADO,,ACE-017,Hijuela de Lérida,,37.5936,riesgo_inferior_umbral,
+,APLAZADO,,ACE-018,Chapín,,58.5403,riesgo_inferior_umbral,
+,APLAZADO,,ACE-020,El Pelirón,,12.7483,riesgo_inferior_umbral,
+,APLAZADO,,ACE-021,El Pelirón,,10.4939,riesgo_inferior_umbral,
+,APLAZADO,,ACE-023,La Granja,,7.2468,riesgo_inferior_umbral,
+,APLAZADO,,ACE-024,La Granja,,26.9018,riesgo_inferior_umbral,
+,APLAZADO,,ACE-025,Zona Norte,,28.1174,riesgo_inferior_umbral,
+,APLAZADO,,ACE-026,Zona Norte,,27.4764,riesgo_inferior_umbral,
+,APLAZADO,,ACE-027,Montealto,,47.5617,riesgo_inferior_umbral,
+,APLAZADO,,ACE-028,Montealto,,30.4233,riesgo_inferior_umbral,

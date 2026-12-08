@@ -1,0 +1,446 @@
+{
+  "operating_saving": 2645.062879999994,
+  "break_even_installation": 38.94793777777744,
+  "break_even_monthly": -0.30086770370370913,
+  "overflow_multiplier_break_even": 7.806811360000019,
+  "equation": "G(p)=Δ−90·(21,60+p/5)",
+  "driver_hour_break_even": 46.34386761935734,
+  "driver_sensitivity_equation": "G(c)=Δtransporte+Δepisodios+c·Δhoras−4914",
+  "residual_at_break_even": 0.0,
+  "fixed_policy": true,
+  "price_grid": [
+    {
+      "price": 0.0,
+      "net_saving": 701.0628799999938
+    },
+    {
+      "price": 8.25,
+      "net_saving": 552.562879999994
+    },
+    {
+      "price": 16.5,
+      "net_saving": 404.06287999999404
+    },
+    {
+      "price": 24.75,
+      "net_saving": 255.56287999999404
+    },
+    {
+      "price": 33.0,
+      "net_saving": 107.06287999999358
+    },
+    {
+      "price": 41.25,
+      "net_saving": -41.43712000000596
+    },
+    {
+      "price": 49.5,
+      "net_saving": -189.93712000000596
+    },
+    {
+      "price": 57.75,
+      "net_saving": -338.4371200000064
+    },
+    {
+      "price": 66.0,
+      "net_saving": -486.9371200000055
+    },
+    {
+      "price": 74.25,
+      "net_saving": -635.4371200000064
+    },
+    {
+      "price": 82.5,
+      "net_saving": -783.937120000006
+    },
+    {
+      "price": 90.75,
+      "net_saving": -932.437120000006
+    },
+    {
+      "price": 99.0,
+      "net_saving": -1080.9371200000064
+    },
+    {
+      "price": 107.25,
+      "net_saving": -1229.4371200000055
+    },
+    {
+      "price": 115.5,
+      "net_saving": -1377.9371200000064
+    },
+    {
+      "price": 123.75,
+      "net_saving": -1526.437120000006
+    },
+    {
+      "price": 132.0,
+      "net_saving": -1674.937120000006
+    },
+    {
+      "price": 140.25,
+      "net_saving": -1823.4371200000069
+    },
+    {
+      "price": 148.5,
+      "net_saving": -1971.937120000006
+    },
+    {
+      "price": 156.75,
+      "net_saving": -2120.437120000006
+    },
+    {
+      "price": 165.0,
+      "net_saving": -2268.937120000006
+    },
+    {
+      "price": 173.25,
+      "net_saving": -2417.437120000006
+    },
+    {
+      "price": 181.5,
+      "net_saving": -2565.937120000006
+    },
+    {
+      "price": 189.75,
+      "net_saving": -2714.437120000006
+    },
+    {
+      "price": 198.0,
+      "net_saving": -2862.937120000006
+    },
+    {
+      "price": 206.25,
+      "net_saving": -3011.437120000006
+    },
+    {
+      "price": 214.5,
+      "net_saving": -3159.937120000006
+    },
+    {
+      "price": 222.75,
+      "net_saving": -3308.437120000007
+    },
+    {
+      "price": 231.0,
+      "net_saving": -3456.937120000007
+    },
+    {
+      "price": 239.25,
+      "net_saving": -3605.437120000006
+    },
+    {
+      "price": 247.5,
+      "net_saving": -3753.937120000005
+    },
+    {
+      "price": 255.75,
+      "net_saving": -3902.437120000006
+    },
+    {
+      "price": 264.0,
+      "net_saving": -4050.937120000007
+    },
+    {
+      "price": 272.25,
+      "net_saving": -4199.437120000007
+    },
+    {
+      "price": 280.5,
+      "net_saving": -4347.937120000006
+    },
+    {
+      "price": 288.75,
+      "net_saving": -4496.437120000005
+    },
+    {
+      "price": 297.0,
+      "net_saving": -4644.937120000006
+    },
+    {
+      "price": 305.25,
+      "net_saving": -4793.437120000007
+    },
+    {
+      "price": 313.5,
+      "net_saving": -4941.937120000007
+    },
+    {
+      "price": 321.75,
+      "net_saving": -5090.437120000005
+    },
+    {
+      "price": 330.0,
+      "net_saving": -5238.937120000005
+    }
+  ],
+  "interpretation": "Cruce positivo en el precio de instalación.",
+  "reasonable_price_crossing": true,
+  "limitations": "Sensibilidad contable a políticas fijas. El coste del sensor no altera la ruta una vez instalado; sí la elección de conjunto. Costes de episodio exigirían reoptimizar políticas para una nueva recomendación.",
+  "risk_reoptimized": {
+    "parameter": "factor común de α de servicio frente a calibración temporal interna",
+    "base_alpha": {
+      "TEX": 0.030014846819238897,
+      "ACE": 0.028286911853848032
+    },
+    "seed": 20261123,
+    "replicas": 1,
+    "reoptimized": true,
+    "grid": [
+      {
+        "factor": 0.25,
+        "alpha_tex": 0.007503711704809724,
+        "alpha_ace": 0.007071727963462008,
+        "operating_saving": 3550.276179999997,
+        "net_saving": -1363.723820000003,
+        "S2_operating_cost": 20992.553799999998,
+        "S1_operating_cost": 17442.27762,
+        "S2_episodes": 9,
+        "S1_episodes": 6,
+        "S2_kg_lost": 113.7871462782849,
+        "S1_kg_lost": 46.103507680287976,
+        "max_balance_error": 4.192770575173199e-10
+      },
+      {
+        "factor": 0.5,
+        "alpha_tex": 0.015007423409619448,
+        "alpha_ace": 0.014143455926924016,
+        "operating_saving": 2850.6660799999954,
+        "net_saving": -2063.3339200000046,
+        "S2_operating_cost": 19889.967239999998,
+        "S1_operating_cost": 17039.301160000003,
+        "S2_episodes": 16,
+        "S1_episodes": 13,
+        "S2_kg_lost": 213.86665596227422,
+        "S1_kg_lost": 66.35772490395334,
+        "max_balance_error": 2.1009327610954642e-10
+      },
+      {
+        "factor": 1.0,
+        "alpha_tex": 0.030014846819238897,
+        "alpha_ace": 0.028286911853848032,
+        "operating_saving": 2876.6812999999856,
+        "net_saving": -2037.3187000000144,
+        "S2_operating_cost": 19507.587679999997,
+        "S1_operating_cost": 16630.90638000001,
+        "S2_episodes": 39,
+        "S1_episodes": 20,
+        "S2_kg_lost": 615.3154283494277,
+        "S1_kg_lost": 163.86782970061765,
+        "max_balance_error": 1.002263161353767e-09
+      },
+      {
+        "factor": 1.5,
+        "alpha_tex": 0.045022270228858345,
+        "alpha_ace": 0.04243036778077205,
+        "operating_saving": 3124.277920000004,
+        "net_saving": -1789.722079999996,
+        "S2_operating_cost": 19487.522600000008,
+        "S1_operating_cost": 16363.244680000003,
+        "S2_episodes": 58,
+        "S1_episodes": 23,
+        "S2_kg_lost": 1124.0521010063776,
+        "S1_kg_lost": 185.95906546579317,
+        "max_balance_error": 4.083631210960448e-10
+      },
+      {
+        "factor": 2.0,
+        "alpha_tex": 0.060029693638477793,
+        "alpha_ace": 0.056573823707696064,
+        "operating_saving": 3232.350819999996,
+        "net_saving": -1681.649180000004,
+        "S2_operating_cost": 19638.45432,
+        "S1_operating_cost": 16406.103500000005,
+        "S2_episodes": 77,
+        "S1_episodes": 30,
+        "S2_kg_lost": 1457.8944909315235,
+        "S1_kg_lost": 249.50432694959196,
+        "max_balance_error": 1.1368683772161603e-10
+      }
+    ],
+    "evaluations": [
+      {
+        "factor": 0.25,
+        "alpha_tex": 0.007503711704809724,
+        "alpha_ace": 0.007071727963462008,
+        "operating_saving": 3550.276179999997,
+        "net_saving": -1363.723820000003,
+        "S2_operating_cost": 20992.553799999998,
+        "S1_operating_cost": 17442.27762,
+        "S2_episodes": 9,
+        "S1_episodes": 6,
+        "S2_kg_lost": 113.7871462782849,
+        "S1_kg_lost": 46.103507680287976,
+        "max_balance_error": 4.192770575173199e-10
+      },
+      {
+        "factor": 0.5,
+        "alpha_tex": 0.015007423409619448,
+        "alpha_ace": 0.014143455926924016,
+        "operating_saving": 2850.6660799999954,
+        "net_saving": -2063.3339200000046,
+        "S2_operating_cost": 19889.967239999998,
+        "S1_operating_cost": 17039.301160000003,
+        "S2_episodes": 16,
+        "S1_episodes": 13,
+        "S2_kg_lost": 213.86665596227422,
+        "S1_kg_lost": 66.35772490395334,
+        "max_balance_error": 2.1009327610954642e-10
+      },
+      {
+        "factor": 1.0,
+        "alpha_tex": 0.030014846819238897,
+        "alpha_ace": 0.028286911853848032,
+        "operating_saving": 2876.6812999999856,
+        "net_saving": -2037.3187000000144,
+        "S2_operating_cost": 19507.587679999997,
+        "S1_operating_cost": 16630.90638000001,
+        "S2_episodes": 39,
+        "S1_episodes": 20,
+        "S2_kg_lost": 615.3154283494277,
+        "S1_kg_lost": 163.86782970061765,
+        "max_balance_error": 1.002263161353767e-09
+      },
+      {
+        "factor": 1.5,
+        "alpha_tex": 0.045022270228858345,
+        "alpha_ace": 0.04243036778077205,
+        "operating_saving": 3124.277920000004,
+        "net_saving": -1789.722079999996,
+        "S2_operating_cost": 19487.522600000008,
+        "S1_operating_cost": 16363.244680000003,
+        "S2_episodes": 58,
+        "S1_episodes": 23,
+        "S2_kg_lost": 1124.0521010063776,
+        "S1_kg_lost": 185.95906546579317,
+        "max_balance_error": 4.083631210960448e-10
+      },
+      {
+        "factor": 2.0,
+        "alpha_tex": 0.060029693638477793,
+        "alpha_ace": 0.056573823707696064,
+        "operating_saving": 3232.350819999996,
+        "net_saving": -1681.649180000004,
+        "S2_operating_cost": 19638.45432,
+        "S1_operating_cost": 16406.103500000005,
+        "S2_episodes": 77,
+        "S1_episodes": 30,
+        "S2_kg_lost": 1457.8944909315235,
+        "S1_kg_lost": 249.50432694959196,
+        "max_balance_error": 1.1368683772161603e-10
+      }
+    ],
+    "bracket": null,
+    "crossing_found": false,
+    "equation": "G(f)=O_S2(f)-O_S1(f)-4914, rutas y recogidas recalculadas para cada f",
+    "scope": "Exploración de una réplica con demanda y ruido emparejados; no prueba de robustez estadística.",
+    "conclusion": "No se observa cambio de decisión en factores 0,25–2 de la α interna; no se inventa un equilibrio.",
+    "limitations": [
+      "Decisiones discretas y heurísticas: no se afirma monotonicidad global ni un punto exacto continuo.",
+      "Una semilla exploratoria, sin intervalo Monte Carlo para el umbral.",
+      "Cambiar α es una decisión de nivel de servicio; comparar también episodios y pérdidas, no solo euros.",
+      "El modelo predictivo permanece congelado y no se vuelve a ajustar."
+    ],
+    "elapsed_seconds": 40.72955839999486
+  },
+  "capacity_reoptimized": {
+    "parameter": "Capacidad útil del camión TEX (ACE fijo)",
+    "grid": [
+      {
+        "capacity_tex_kg": 1400.0,
+        "robust_slots_tex": 6,
+        "capacity_ace_kg": 600.0,
+        "net_saving": -2037.3187000000144,
+        "operating_saving": 2876.6812999999856,
+        "S2_operating_cost": 19507.587679999997,
+        "S1_operating_cost": 16630.90638000001,
+        "S2_episodes": 39,
+        "S1_episodes": 20,
+        "S2_kg_lost": 615.3154283494277,
+        "S1_kg_lost": 163.86782970061765,
+        "max_balance_error": 1.002263161353767e-09,
+        "reused_identical_slot_constraint": false
+      },
+      {
+        "capacity_tex_kg": 1300.0,
+        "robust_slots_tex": 5,
+        "capacity_ace_kg": 600.0,
+        "net_saving": -1717.8389800000004,
+        "operating_saving": 3196.1610199999996,
+        "S2_operating_cost": 20956.83642,
+        "S1_operating_cost": 17760.6754,
+        "S2_episodes": 40,
+        "S1_episodes": 21,
+        "S2_kg_lost": 606.7702902150747,
+        "S1_kg_lost": 180.54156633972798,
+        "max_balance_error": 5.766196409240365e-10,
+        "reused_identical_slot_constraint": false
+      },
+      {
+        "capacity_tex_kg": 1100.0,
+        "robust_slots_tex": 5,
+        "capacity_ace_kg": 600.0,
+        "net_saving": -1717.8389800000004,
+        "operating_saving": 3196.1610199999996,
+        "S2_operating_cost": 20956.83642,
+        "S1_operating_cost": 17760.6754,
+        "S2_episodes": 40,
+        "S1_episodes": 21,
+        "S2_kg_lost": 606.7702902150747,
+        "S1_kg_lost": 180.54156633972798,
+        "max_balance_error": 5.766196409240365e-10,
+        "reused_identical_slot_constraint": true
+      },
+      {
+        "capacity_tex_kg": 1000.0,
+        "robust_slots_tex": 4,
+        "capacity_ace_kg": 600.0,
+        "net_saving": -1677.9838600000003,
+        "operating_saving": 3236.0161399999997,
+        "S2_operating_cost": 22896.047359999997,
+        "S1_operating_cost": 19660.031219999997,
+        "S2_episodes": 41,
+        "S1_episodes": 27,
+        "S2_kg_lost": 650.5898932360784,
+        "S1_kg_lost": 269.31018917358733,
+        "max_balance_error": 7.503331289626658e-10,
+        "reused_identical_slot_constraint": false
+      },
+      {
+        "capacity_tex_kg": 880.0,
+        "robust_slots_tex": 4,
+        "capacity_ace_kg": 600.0,
+        "net_saving": -1677.9838600000003,
+        "operating_saving": 3236.0161399999997,
+        "S2_operating_cost": 22896.047359999997,
+        "S1_operating_cost": 19660.031219999997,
+        "S2_episodes": 41,
+        "S1_episodes": 27,
+        "S2_kg_lost": 650.5898932360784,
+        "S1_kg_lost": 269.31018917358733,
+        "max_balance_error": 7.503331289626658e-10,
+        "reused_identical_slot_constraint": true
+      }
+    ],
+    "bracket": null,
+    "crossing_found": false,
+    "seed": 20261123,
+    "replicas": 1,
+    "base_alpha": {
+      "TEX": 0.030014846819238897,
+      "ACE": 0.028286911853848032
+    },
+    "reoptimized": true,
+    "equation": "G(Q)=O_S2(Q)-O_S1(Q)-4914",
+    "scope": "Una réplica exploratoria de año tipo; verdad Gamma estacional y ruido comunes a políticas; no datos observados.",
+    "conclusion": "No se observa cambio de decisión entre 880 y 1400 kg TEX (4–6 reservas completas por viaje).",
+    "limitations": [
+      "Una semilla exploratoria, sin intervalo Monte Carlo del umbral.",
+      "Restricción conservadora: reserva de capacidad completa por contenedor, no carga media.",
+      "Capacidad y nivel de servicio deben compararse junto a episodios y pérdidas, no solo ahorro.",
+      "No se afirma optimalidad global de las rutas ni de la elección de sensores."
+    ],
+    "capacity_restored": true,
+    "elapsed_seconds": 24.254465400008485
+  }
+}

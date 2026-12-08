@@ -1,0 +1,14 @@
+{
+  "containers": 90,
+  "restricted": 11,
+  "visits": 3689,
+  "missing_weights": 152,
+  "overflows": 708,
+  "above_capacity": 342,
+  "distance_shape": [
+    91,
+    91
+  ],
+  "train": 3262,
+  "holdout": 427
+}

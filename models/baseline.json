@@ -1,0 +1,728 @@
+{
+  "TEX": {
+    "tipo": "TEX",
+    "advanced": false,
+    "ids": [
+      "TEX-001",
+      "TEX-002",
+      "TEX-003",
+      "TEX-004",
+      "TEX-005",
+      "TEX-006",
+      "TEX-007",
+      "TEX-008",
+      "TEX-009",
+      "TEX-010",
+      "TEX-011",
+      "TEX-012",
+      "TEX-013",
+      "TEX-014",
+      "TEX-015",
+      "TEX-016",
+      "TEX-017",
+      "TEX-018",
+      "TEX-019",
+      "TEX-020",
+      "TEX-022",
+      "TEX-023",
+      "TEX-024",
+      "TEX-025",
+      "TEX-026",
+      "TEX-027",
+      "TEX-028",
+      "TEX-029",
+      "TEX-030",
+      "TEX-031",
+      "TEX-032",
+      "TEX-033",
+      "TEX-034",
+      "TEX-035",
+      "TEX-036",
+      "TEX-037",
+      "TEX-038",
+      "TEX-039",
+      "TEX-040",
+      "TEX-041",
+      "TEX-042",
+      "TEX-043",
+      "TEX-044",
+      "TEX-045",
+      "TEX-046",
+      "TEX-047",
+      "TEX-048",
+      "TEX-049",
+      "TEX-050",
+      "TEX-051",
+      "TEX-052",
+      "TEX-053",
+      "TEX-054",
+      "TEX-055",
+      "TEX-056",
+      "TEX-057",
+      "TEX-058",
+      "TEX-059"
+    ],
+    "locations": [
+      "calle",
+      "colegio",
+      "parroquia",
+      "punto limpio",
+      "supermercado"
+    ],
+    "metadata": {
+      "TEX-001": {
+        "ubicacion": "calle",
+        "barrio": "Centro",
+        "capacity_kg": 220.0
+      },
+      "TEX-002": {
+        "ubicacion": "supermercado",
+        "barrio": "Centro",
+        "capacity_kg": 220.0
+      },
+      "TEX-003": {
+        "ubicacion": "colegio",
+        "barrio": "Centro",
+        "capacity_kg": 220.0
+      },
+      "TEX-004": {
+        "ubicacion": "supermercado",
+        "barrio": "Centro",
+        "capacity_kg": 220.0
+      },
+      "TEX-005": {
+        "ubicacion": "punto limpio",
+        "barrio": "Centro",
+        "capacity_kg": 220.0
+      },
+      "TEX-006": {
+        "ubicacion": "calle",
+        "barrio": "Centro",
+        "capacity_kg": 220.0
+      },
+      "TEX-007": {
+        "ubicacion": "punto limpio",
+        "barrio": "San Miguel",
+        "capacity_kg": 220.0
+      },
+      "TEX-008": {
+        "ubicacion": "supermercado",
+        "barrio": "San Miguel",
+        "capacity_kg": 220.0
+      },
+      "TEX-009": {
+        "ubicacion": "calle",
+        "barrio": "San Miguel",
+        "capacity_kg": 220.0
+      },
+      "TEX-010": {
+        "ubicacion": "parroquia",
+        "barrio": "San Miguel",
+        "capacity_kg": 220.0
+      },
+      "TEX-011": {
+        "ubicacion": "calle",
+        "barrio": "Santiago",
+        "capacity_kg": 220.0
+      },
+      "TEX-012": {
+        "ubicacion": "parroquia",
+        "barrio": "Santiago",
+        "capacity_kg": 220.0
+      },
+      "TEX-013": {
+        "ubicacion": "colegio",
+        "barrio": "Santiago",
+        "capacity_kg": 220.0
+      },
+      "TEX-014": {
+        "ubicacion": "calle",
+        "barrio": "Santiago",
+        "capacity_kg": 220.0
+      },
+      "TEX-015": {
+        "ubicacion": "calle",
+        "barrio": "San Benito",
+        "capacity_kg": 220.0
+      },
+      "TEX-016": {
+        "ubicacion": "calle",
+        "barrio": "San Benito",
+        "capacity_kg": 220.0
+      },
+      "TEX-017": {
+        "ubicacion": "calle",
+        "barrio": "San Benito",
+        "capacity_kg": 220.0
+      },
+      "TEX-018": {
+        "ubicacion": "calle",
+        "barrio": "San Benito",
+        "capacity_kg": 220.0
+      },
+      "TEX-019": {
+        "ubicacion": "punto limpio",
+        "barrio": "San Benito",
+        "capacity_kg": 220.0
+      },
+      "TEX-020": {
+        "ubicacion": "calle",
+        "barrio": "La Plata",
+        "capacity_kg": 220.0
+      },
+      "TEX-021": {
+        "ubicacion": "calle",
+        "barrio": "La Plata",
+        "capacity_kg": 220.0
+      },
+      "TEX-022": {
+        "ubicacion": "calle",
+        "barrio": "La Plata",
+        "capacity_kg": 220.0
+      },
+      "TEX-023": {
+        "ubicacion": "calle",
+        "barrio": "La Plata",
+        "capacity_kg": 220.0
+      },
+      "TEX-024": {
+        "ubicacion": "supermercado",
+        "barrio": "La Plata",
+        "capacity_kg": 220.0
+      },
+      "TEX-025": {
+        "ubicacion": "punto limpio",
+        "barrio": "Picadueñas",
+        "capacity_kg": 220.0
+      },
+      "TEX-026": {
+        "ubicacion": "supermercado",
+        "barrio": "Picadueñas",
+        "capacity_kg": 220.0
+      },
+      "TEX-027": {
+        "ubicacion": "supermercado",
+        "barrio": "Picadueñas",
+        "capacity_kg": 220.0
+      },
+      "TEX-028": {
+        "ubicacion": "supermercado",
+        "barrio": "Picadueñas",
+        "capacity_kg": 220.0
+      },
+      "TEX-029": {
+        "ubicacion": "calle",
+        "barrio": "Hijuela de Lérida",
+        "capacity_kg": 220.0
+      },
+      "TEX-030": {
+        "ubicacion": "calle",
+        "barrio": "Hijuela de Lérida",
+        "capacity_kg": 220.0
+      },
+      "TEX-031": {
+        "ubicacion": "supermercado",
+        "barrio": "Hijuela de Lérida",
+        "capacity_kg": 220.0
+      },
+      "TEX-032": {
+        "ubicacion": "calle",
+        "barrio": "Hijuela de Lérida",
+        "capacity_kg": 220.0
+      },
+      "TEX-033": {
+        "ubicacion": "calle",
+        "barrio": "Chapín",
+        "capacity_kg": 220.0
+      },
+      "TEX-034": {
+        "ubicacion": "calle",
+        "barrio": "Chapín",
+        "capacity_kg": 220.0
+      },
+      "TEX-035": {
+        "ubicacion": "calle",
+        "barrio": "Chapín",
+        "capacity_kg": 220.0
+      },
+      "TEX-036": {
+        "ubicacion": "calle",
+        "barrio": "Chapín",
+        "capacity_kg": 220.0
+      },
+      "TEX-037": {
+        "ubicacion": "calle",
+        "barrio": "El Pelirón",
+        "capacity_kg": 220.0
+      },
+      "TEX-038": {
+        "ubicacion": "calle",
+        "barrio": "El Pelirón",
+        "capacity_kg": 220.0
+      },
+      "TEX-039": {
+        "ubicacion": "calle",
+        "barrio": "El Pelirón",
+        "capacity_kg": 220.0
+      },
+      "TEX-040": {
+        "ubicacion": "calle",
+        "barrio": "La Granja",
+        "capacity_kg": 220.0
+      },
+      "TEX-041": {
+        "ubicacion": "parroquia",
+        "barrio": "La Granja",
+        "capacity_kg": 220.0
+      },
+      "TEX-042": {
+        "ubicacion": "punto limpio",
+        "barrio": "La Granja",
+        "capacity_kg": 220.0
+      },
+      "TEX-043": {
+        "ubicacion": "punto limpio",
+        "barrio": "La Granja",
+        "capacity_kg": 220.0
+      },
+      "TEX-044": {
+        "ubicacion": "supermercado",
+        "barrio": "La Granja",
+        "capacity_kg": 220.0
+      },
+      "TEX-045": {
+        "ubicacion": "calle",
+        "barrio": "Zona Norte",
+        "capacity_kg": 220.0
+      },
+      "TEX-046": {
+        "ubicacion": "parroquia",
+        "barrio": "Zona Norte",
+        "capacity_kg": 220.0
+      },
+      "TEX-047": {
+        "ubicacion": "calle",
+        "barrio": "Zona Norte",
+        "capacity_kg": 220.0
+      },
+      "TEX-048": {
+        "ubicacion": "calle",
+        "barrio": "Zona Norte",
+        "capacity_kg": 220.0
+      },
+      "TEX-049": {
+        "ubicacion": "calle",
+        "barrio": "Zona Norte",
+        "capacity_kg": 220.0
+      },
+      "TEX-050": {
+        "ubicacion": "parroquia",
+        "barrio": "Montealto",
+        "capacity_kg": 220.0
+      },
+      "TEX-051": {
+        "ubicacion": "supermercado",
+        "barrio": "Montealto",
+        "capacity_kg": 220.0
+      },
+      "TEX-052": {
+        "ubicacion": "calle",
+        "barrio": "Montealto",
+        "capacity_kg": 220.0
+      },
+      "TEX-053": {
+        "ubicacion": "supermercado",
+        "barrio": "Montealto",
+        "capacity_kg": 220.0
+      },
+      "TEX-054": {
+        "ubicacion": "supermercado",
+        "barrio": "Estancia Barrera",
+        "capacity_kg": 220.0
+      },
+      "TEX-055": {
+        "ubicacion": "calle",
+        "barrio": "Estancia Barrera",
+        "capacity_kg": 220.0
+      },
+      "TEX-056": {
+        "ubicacion": "calle",
+        "barrio": "Estancia Barrera",
+        "capacity_kg": 220.0
+      },
+      "TEX-057": {
+        "ubicacion": "calle",
+        "barrio": "Estancia Barrera",
+        "capacity_kg": 220.0
+      },
+      "TEX-058": {
+        "ubicacion": "calle",
+        "barrio": "Guadalcacín",
+        "capacity_kg": 220.0
+      },
+      "TEX-059": {
+        "ubicacion": "calle",
+        "barrio": "Guadalcacín",
+        "capacity_kg": 220.0
+      },
+      "TEX-060": {
+        "ubicacion": "parroquia",
+        "barrio": "Guadalcacín",
+        "capacity_kg": 220.0
+      }
+    },
+    "beta": [
+      2.1067390296465502,
+      -0.27982961286929003,
+      0.11587190457856142,
+      0.41473981486683664,
+      0.37306521563103173,
+      1.0926216588432882,
+      0.062398624007145964,
+      -0.23205191210254345,
+      0.5267445022884472,
+      0.4460212525743737,
+      0.0016750425761646519,
+      0.22683789780238428,
+      0.12347634966689056,
+      -0.3974446428928684,
+      -0.26226501929996365,
+      0.7903341164882146,
+      0.3654037314669589,
+      -0.04742512282775017,
+      -0.6661822070620721,
+      -0.46739471776788755,
+      0.11174755826762445,
+      -0.529744238828805,
+      -0.027277468817351384,
+      -0.6228816388851672,
+      0.40585713570881826,
+      -0.4462993746915213,
+      0.21072652146723397,
+      -0.1528808657928884,
+      -0.05350553420641261,
+      -0.42378862203911005,
+      -0.043857825461858145,
+      0.708176400118261,
+      -0.6685295469397109,
+      0.20386600088924728,
+      -0.07299156545822313,
+      -0.34321732672564564,
+      0.30120935801551735,
+      0.40109089195001824,
+      -0.6030806901483786,
+      0.22360641571542422,
+      -0.4386037910726971,
+      -0.04210005144201123,
+      -0.24813545588896774,
+      0.4185286187487392,
+      -0.42104362130844186,
+      0.5666790063433154,
+      -0.14946890257865875,
+      0.27867220313414426,
+      -0.4340923430499939,
+      0.6717614420990627,
+      -0.00962770296410774,
+      -0.25655959617488067,
+      0.38307727175115475,
+      -0.2372794725010488,
+      -0.20593779635503762,
+      0.056383267088844176,
+      -0.2655608492659069,
+      -0.16455854066182904,
+      0.009323845991760235,
+      -0.01959701168183069,
+      0.04036627725645967,
+      -0.3620556723997175,
+      0.6985561706556418
+    ],
+    "seasonal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": 8.075974504885847,
+    "weight_noise": 0.020217272727272775,
+    "fit_info": {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 9808.650837371444,
+      "iterations": 72,
+      "n": 2571,
+      "censored": 498,
+      "missing_weight": 99,
+      "cutoff": "2026-08-31",
+      "ridge": 6.0,
+      "quadrature_nodes": 32,
+      "elapsed_seconds": 0.5741055999824312,
+      "max_gradient": 0.053530693088601033,
+      "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+    },
+    "formulation": "X_d~Gamma(mu_d/theta,theta); mass=min(sum(X),C)"
+  },
+  "ACE": {
+    "tipo": "ACE",
+    "advanced": false,
+    "ids": [
+      "ACE-001",
+      "ACE-002",
+      "ACE-003",
+      "ACE-004",
+      "ACE-005",
+      "ACE-006",
+      "ACE-007",
+      "ACE-008",
+      "ACE-009",
+      "ACE-010",
+      "ACE-011",
+      "ACE-012",
+      "ACE-013",
+      "ACE-014",
+      "ACE-015",
+      "ACE-016",
+      "ACE-017",
+      "ACE-018",
+      "ACE-019",
+      "ACE-020",
+      "ACE-021",
+      "ACE-022",
+      "ACE-023",
+      "ACE-024",
+      "ACE-025",
+      "ACE-026",
+      "ACE-027",
+      "ACE-028",
+      "ACE-029",
+      "ACE-030"
+    ],
+    "locations": [
+      "calle",
+      "colegio",
+      "mercado",
+      "supermercado",
+      "zona de bares"
+    ],
+    "metadata": {
+      "ACE-001": {
+        "ubicacion": "mercado",
+        "barrio": "Centro",
+        "capacity_kg": 130.0
+      },
+      "ACE-002": {
+        "ubicacion": "calle",
+        "barrio": "Centro",
+        "capacity_kg": 130.0
+      },
+      "ACE-003": {
+        "ubicacion": "calle",
+        "barrio": "Centro",
+        "capacity_kg": 130.0
+      },
+      "ACE-004": {
+        "ubicacion": "calle",
+        "barrio": "Centro",
+        "capacity_kg": 130.0
+      },
+      "ACE-005": {
+        "ubicacion": "mercado",
+        "barrio": "Centro",
+        "capacity_kg": 130.0
+      },
+      "ACE-006": {
+        "ubicacion": "calle",
+        "barrio": "San Miguel",
+        "capacity_kg": 130.0
+      },
+      "ACE-007": {
+        "ubicacion": "supermercado",
+        "barrio": "San Miguel",
+        "capacity_kg": 130.0
+      },
+      "ACE-008": {
+        "ubicacion": "calle",
+        "barrio": "Santiago",
+        "capacity_kg": 130.0
+      },
+      "ACE-009": {
+        "ubicacion": "calle",
+        "barrio": "Santiago",
+        "capacity_kg": 130.0
+      },
+      "ACE-010": {
+        "ubicacion": "calle",
+        "barrio": "San Benito",
+        "capacity_kg": 130.0
+      },
+      "ACE-011": {
+        "ubicacion": "calle",
+        "barrio": "San Benito",
+        "capacity_kg": 130.0
+      },
+      "ACE-012": {
+        "ubicacion": "calle",
+        "barrio": "La Plata",
+        "capacity_kg": 130.0
+      },
+      "ACE-013": {
+        "ubicacion": "supermercado",
+        "barrio": "La Plata",
+        "capacity_kg": 130.0
+      },
+      "ACE-014": {
+        "ubicacion": "calle",
+        "barrio": "Picadueñas",
+        "capacity_kg": 130.0
+      },
+      "ACE-015": {
+        "ubicacion": "calle",
+        "barrio": "Picadueñas",
+        "capacity_kg": 130.0
+      },
+      "ACE-016": {
+        "ubicacion": "supermercado",
+        "barrio": "Hijuela de Lérida",
+        "capacity_kg": 130.0
+      },
+      "ACE-017": {
+        "ubicacion": "zona de bares",
+        "barrio": "Hijuela de Lérida",
+        "capacity_kg": 130.0
+      },
+      "ACE-018": {
+        "ubicacion": "supermercado",
+        "barrio": "Chapín",
+        "capacity_kg": 130.0
+      },
+      "ACE-019": {
+        "ubicacion": "supermercado",
+        "barrio": "Chapín",
+        "capacity_kg": 130.0
+      },
+      "ACE-020": {
+        "ubicacion": "calle",
+        "barrio": "El Pelirón",
+        "capacity_kg": 130.0
+      },
+      "ACE-021": {
+        "ubicacion": "supermercado",
+        "barrio": "El Pelirón",
+        "capacity_kg": 130.0
+      },
+      "ACE-022": {
+        "ubicacion": "supermercado",
+        "barrio": "La Granja",
+        "capacity_kg": 130.0
+      },
+      "ACE-023": {
+        "ubicacion": "calle",
+        "barrio": "La Granja",
+        "capacity_kg": 130.0
+      },
+      "ACE-024": {
+        "ubicacion": "calle",
+        "barrio": "La Granja",
+        "capacity_kg": 130.0
+      },
+      "ACE-025": {
+        "ubicacion": "colegio",
+        "barrio": "Zona Norte",
+        "capacity_kg": 130.0
+      },
+      "ACE-026": {
+        "ubicacion": "supermercado",
+        "barrio": "Zona Norte",
+        "capacity_kg": 130.0
+      },
+      "ACE-027": {
+        "ubicacion": "supermercado",
+        "barrio": "Montealto",
+        "capacity_kg": 130.0
+      },
+      "ACE-028": {
+        "ubicacion": "calle",
+        "barrio": "Montealto",
+        "capacity_kg": 130.0
+      },
+      "ACE-029": {
+        "ubicacion": "calle",
+        "barrio": "Estancia Barrera",
+        "capacity_kg": 130.0
+      },
+      "ACE-030": {
+        "ubicacion": "calle",
+        "barrio": "Guadalcacín",
+        "capacity_kg": 130.0
+      }
+    },
+    "beta": [
+      0.9016551227865689,
+      -0.25485194061816147,
+      0.20765392252012393,
+      0.25648061700868946,
+      0.5578705619465846,
+      -0.17949933238562513,
+      -0.4539730191872353,
+      -0.5399604143705743,
+      0.3248639897290412,
+      0.38604745884076547,
+      -0.37669203540394597,
+      0.38799741598336707,
+      0.44123033825119384,
+      0.26750194736286237,
+      0.11280243142832463,
+      0.0004538032154954181,
+      -0.07719430517609673,
+      -0.20148805555078464,
+      0.5104201678017914,
+      -0.4538962557794543,
+      0.5137242287205596,
+      0.5578705619465846,
+      0.42667360829225287,
+      0.31999735160662707,
+      0.034303895724611594,
+      -0.4167832025875535,
+      0.25173102409796433,
+      -0.5305386218827999,
+      -0.09436893978146155,
+      -0.25485194061816147,
+      -0.7892470749933423,
+      -0.24054786282035145,
+      -0.4308849939389149,
+      0.32553091887241326,
+      0.19276475957545403
+    ],
+    "seasonal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "theta": 2.5370499580188484,
+    "weight_noise": 0.01938784615384602,
+    "fit_info": {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2234.2168791610534,
+      "iterations": 50,
+      "n": 691,
+      "censored": 119,
+      "missing_weight": 36,
+      "cutoff": "2026-08-26",
+      "ridge": 6.0,
+      "quadrature_nodes": 32,
+      "elapsed_seconds": 0.09767930000089109,
+      "max_gradient": 0.09988757488548217,
+      "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+    },
+    "formulation": "X_d~Gamma(mu_d/theta,theta); mass=min(sum(X),C)"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "S2_TEX": {
+    "valid": true,
+    "errors": [],
+    "checks": 110,
+    "recalculated": {
+      "km": 31.836,
+      "finish_min": 176.40640000000005,
+      "kg_expected": 1670.547942148967,
+      "kg_reserved": 2200.0,
+      "expected_overflows": 0.23761371274529636,
+      "total_cost": 82.2417713823589
+    }
+  },
+  "S2_ACE": {
+    "valid": true,
+    "errors": [],
+    "checks": 86,
+    "recalculated": {
+      "km": 33.388,
+      "finish_min": 138.1312,
+      "kg_expected": 635.3368222792367,
+      "kg_reserved": 910.0,
+      "expected_overflows": 0.050716631441937485,
+      "total_cost": 58.04113262883875
+    }
+  },
+  "S1_TEX": {
+    "valid": true,
+    "errors": [],
+    "checks": 118,
+    "recalculated": {
+      "km": 39.28,
+      "finish_min": 200.272,
+      "kg_expected": 2182.473283503098,
+      "kg_reserved": 2420.0,
+      "expected_overflows": 0.02263336579196651,
+      "total_cost": 87.27180097375897
+    }
+  },
+  "S1_ACE": {
+    "valid": true,
+    "errors": [],
+    "checks": 53,
+    "recalculated": {
+      "km": 21.314,
+      "finish_min": 82.1536,
+      "kg_expected": 396.08876640721667,
+      "kg_reserved": 520.0,
+      "expected_overflows": 0.0034278395698998407,
+      "total_cost": 34.363956791397996
+    }
+  }
+}

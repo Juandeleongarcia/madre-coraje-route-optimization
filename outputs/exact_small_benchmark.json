@@ -1,0 +1,20 @@
+{
+  "ids": [
+    "TEX-020",
+    "TEX-022",
+    "TEX-023",
+    "TEX-024",
+    "TEX-029",
+    "TEX-030"
+  ],
+  "km": 20.241,
+  "order": [
+    "TEX-020",
+    "TEX-029",
+    "TEX-030",
+    "TEX-023",
+    "TEX-022",
+    "TEX-024"
+  ],
+  "scope": "Distancia exacta de un subconjunto fijo, sin extrapolar optimalidad al caso completo"
+}

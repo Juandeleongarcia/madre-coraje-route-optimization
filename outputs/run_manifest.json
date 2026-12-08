@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "project": "Madre Coraje · proyecto académico UAX",
+  "operation_date": "2026-11-23",
+  "cutoff": "2026-08-31",
+  "seed": 20261123,
+  "original_hashes": {
+    "data/raw/contenedores.csv": true,
+    "data/raw/historico_recogidas.csv": true,
+    "data/raw/lecturas_sensores.csv": true,
+    "data/raw/matriz_distancias.csv": true,
+    "docs/assignment/ENUNCIADO.pdf": true
+  },
+  "elapsed_seconds": 158.04367340001045,
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.6",
+    "pytest": "9.1.1"
+  },
+  "python": "3.13.7",
+  "method": "Heurística factible con capacidad robusta; sin certificado de optimalidad",
+  "selected_model": "baseline",
+  "sensor_cost_annual": 4914,
+  "simulated": true
+}

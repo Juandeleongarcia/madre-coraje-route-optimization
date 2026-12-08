@@ -1,0 +1,194 @@
+{
+  "browser": "Chrome headless, fresh temporary profile",
+  "url": "http://127.0.0.1:63393/",
+  "external_network": "blocked by local non-listening proxy",
+  "checks": {
+    "four_selectors_map_table_kpi_downloads": true,
+    "navigation_operaciones": {
+      "visible": "block",
+      "plots": 0,
+      "errors": 0
+    },
+    "navigation_historico": {
+      "visible": "block",
+      "plots": 3,
+      "errors": 0
+    },
+    "navigation_modelo": {
+      "visible": "block",
+      "plots": 5,
+      "errors": 0
+    },
+    "navigation_direccion": {
+      "visible": "block",
+      "plots": 3,
+      "errors": 0
+    },
+    "confusion_waste_selector": true,
+    "print_styles_keep_driver_sheet": true,
+    "container_popup_from_driver_sheet": true,
+    "mobile_no_page_overflow": {
+      "width": 390,
+      "scrollWidth": 375
+    },
+    "no_js_exceptions_or_console_errors": true,
+    "offline_no_external_requests": true
+  },
+  "screenshots": [
+    "outputs/frontend/operaciones.png",
+    "outputs/frontend/historico.png",
+    "outputs/frontend/modelo.png",
+    "outputs/frontend/direccion.png",
+    "outputs/frontend/operaciones_movil.png"
+  ],
+  "route_views": {
+    "S1_TEX": {
+      "key": "S1_TEX",
+      "kpis": [
+        "11",
+        "2182kg",
+        "39,3km",
+        "2",
+        "11:20",
+        "87,27€",
+        "0,02"
+      ],
+      "stops": 11,
+      "deferred": 49,
+      "summary": {
+        "containers": 11,
+        "candidates": 11,
+        "deferred": 49,
+        "urgent_deferred": 0,
+        "trips": 2,
+        "kg_expected": 2182.473283503098,
+        "kg_reserved": 2420,
+        "km": 39.28,
+        "finish_min": 200.272,
+        "finish": "11:20:16",
+        "active_hours": 3.3378666666666663,
+        "transport_cost": 16.4976,
+        "driver_cost": 70.09519999999999,
+        "expected_overflows": 0.02263336579196651,
+        "existing_overflows_probability_sum": 2.513671875,
+        "overflow_cost": 0.6790009737589953,
+        "total_cost": 87.27180097375897,
+        "cost_per_kg": 0.03998756898122418,
+        "service_risk_excess_sum": 0
+      },
+      "markers": 63
+    },
+    "S1_ACE": {
+      "key": "S1_ACE",
+      "kpis": [
+        "4",
+        "396kg",
+        "21,3km",
+        "1",
+        "09:22",
+        "34,36€",
+        "0,00"
+      ],
+      "stops": 4,
+      "deferred": 26,
+      "summary": {
+        "containers": 4,
+        "candidates": 4,
+        "deferred": 26,
+        "urgent_deferred": 0,
+        "trips": 1,
+        "kg_expected": 396.08876640721667,
+        "kg_reserved": 520,
+        "km": 21.314,
+        "finish_min": 82.1536,
+        "finish": "09:22:09",
+        "active_hours": 1.3692266666666666,
+        "transport_cost": 5.54164,
+        "driver_cost": 28.75376,
+        "expected_overflows": 0.0034278395698998407,
+        "existing_overflows_probability_sum": 0.5654296875,
+        "overflow_cost": 0.06855679139799681,
+        "total_cost": 34.363956791397996,
+        "cost_per_kg": 0.08675822115103513,
+        "service_risk_excess_sum": 0
+      },
+      "markers": 32
+    },
+    "S2_TEX": {
+      "key": "S2_TEX",
+      "kpis": [
+        "10",
+        "1671kg",
+        "31,8km",
+        "2",
+        "10:56",
+        "82,24€",
+        "0,24"
+      ],
+      "stops": 10,
+      "deferred": 50,
+      "summary": {
+        "containers": 10,
+        "candidates": 10,
+        "deferred": 50,
+        "urgent_deferred": 0,
+        "trips": 2,
+        "kg_expected": 1670.547942148967,
+        "kg_reserved": 2200,
+        "km": 31.836,
+        "finish_min": 176.40640000000005,
+        "finish": "10:56:24",
+        "active_hours": 2.9401066666666673,
+        "transport_cost": 13.37112,
+        "driver_cost": 61.74224000000002,
+        "expected_overflows": 0.23761371274529636,
+        "existing_overflows_probability_sum": 2.0950556281643964,
+        "overflow_cost": 7.128411382358891,
+        "total_cost": 82.2417713823589,
+        "cost_per_kg": 0.04923041674372085,
+        "service_risk_excess_sum": 0
+      },
+      "markers": 63
+    },
+    "S2_ACE": {
+      "key": "S2_ACE",
+      "kpis": [
+        "7",
+        "635kg",
+        "33,4km",
+        "2",
+        "10:18",
+        "58,04€",
+        "0,05"
+      ],
+      "stops": 7,
+      "deferred": 23,
+      "summary": {
+        "containers": 7,
+        "candidates": 7,
+        "deferred": 23,
+        "urgent_deferred": 0,
+        "trips": 2,
+        "kg_expected": 635.3368222792367,
+        "kg_reserved": 910,
+        "km": 33.388,
+        "finish_min": 138.1312,
+        "finish": "10:18:08",
+        "active_hours": 2.3021866666666666,
+        "transport_cost": 8.68088,
+        "driver_cost": 48.34592,
+        "expected_overflows": 0.050716631441937485,
+        "existing_overflows_probability_sum": 0.7552257658279866,
+        "overflow_cost": 1.0143326288387498,
+        "total_cost": 58.04113262883875,
+        "cost_per_kg": 0.09135490120125465,
+        "service_risk_excess_sum": 0
+      },
+      "markers": 33
+    }
+  },
+  "exceptions": [],
+  "console_errors": [],
+  "external_http_requests": [],
+  "result": "PASS"
+}

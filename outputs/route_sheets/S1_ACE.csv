@@ -1,0 +1,33 @@
+﻿viaje,evento,orden,id,barrio,hora,kg_esperados,motivo,fin_servicio
+1.0000,SALIDA BASE,0.0000,BASE,Guadalcacín,08:00:00,,,
+1.0000,RECOGIDA,1.0000,ACE-019,Chapín,08:13:37,93.9202,,08:17:37
+1.0000,RECOGIDA,2.0000,ACE-017,Hijuela de Lérida,08:28:40,57.7151,,08:32:40
+1.0000,RECOGIDA,3.0000,ACE-016,Hijuela de Lérida,08:34:45,126.6235,,08:38:45
+1.0000,RECOGIDA,4.0000,ACE-014,Picadueñas,08:45:31,117.8299,,08:49:31
+1.0000,RETORNO Y DESCARGA,5.0000,BASE,Guadalcacín,09:07:09,396.0888,,09:22:09
+,APLAZADO,,ACE-001,Centro,,34.7461,riesgo_inferior_umbral,
+,APLAZADO,,ACE-002,Centro,,17.7038,riesgo_inferior_umbral,
+,APLAZADO,,ACE-003,Centro,,13.0556,riesgo_inferior_umbral,
+,APLAZADO,,ACE-004,Centro,,41.8161,riesgo_inferior_umbral,
+,APLAZADO,,ACE-005,Centro,,53.6813,riesgo_inferior_umbral,
+,APLAZADO,,ACE-006,San Miguel,,14.7794,riesgo_inferior_umbral,
+,APLAZADO,,ACE-007,San Miguel,,31.5459,riesgo_inferior_umbral,
+,APLAZADO,,ACE-008,Santiago,,85.5636,riesgo_inferior_umbral,
+,APLAZADO,,ACE-009,Santiago,,71.2158,riesgo_inferior_umbral,
+,APLAZADO,,ACE-010,San Benito,,10.9040,riesgo_inferior_umbral,
+,APLAZADO,,ACE-011,San Benito,,17.6258,riesgo_inferior_umbral,
+,APLAZADO,,ACE-012,La Plata,,69.5827,riesgo_inferior_umbral,
+,APLAZADO,,ACE-013,La Plata,,83.3468,riesgo_inferior_umbral,
+,APLAZADO,,ACE-015,Picadueñas,,53.8082,riesgo_inferior_umbral,
+,APLAZADO,,ACE-018,Chapín,,66.5367,riesgo_inferior_umbral,
+,APLAZADO,,ACE-020,El Pelirón,,4.5133,riesgo_inferior_umbral,
+,APLAZADO,,ACE-021,El Pelirón,,5.3481,riesgo_inferior_umbral,
+,APLAZADO,,ACE-022,La Granja,,72.6675,riesgo_inferior_umbral,
+,APLAZADO,,ACE-023,La Granja,,5.8615,riesgo_inferior_umbral,
+,APLAZADO,,ACE-024,La Granja,,26.1464,riesgo_inferior_umbral,
+,APLAZADO,,ACE-025,Zona Norte,,19.7051,riesgo_inferior_umbral,
+,APLAZADO,,ACE-026,Zona Norte,,24.6698,riesgo_inferior_umbral,
+,APLAZADO,,ACE-027,Montealto,,54.4740,riesgo_inferior_umbral,
+,APLAZADO,,ACE-028,Montealto,,29.6846,riesgo_inferior_umbral,
+,APLAZADO,,ACE-029,Estancia Barrera,,83.9802,riesgo_inferior_umbral,
+,APLAZADO,,ACE-030,Guadalcacín,,90.0821,riesgo_inferior_umbral,

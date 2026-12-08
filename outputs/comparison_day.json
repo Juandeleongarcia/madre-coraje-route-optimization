@@ -1,0 +1,57 @@
+{
+  "routes": [
+    {
+      "solution": "S2_TEX",
+      "scenario": "S2",
+      "waste": "TEX",
+      "kg_expected_common": 1834.1197623642252,
+      "expected_overflows_common": 2.15145471446766,
+      "transport_cost": 13.37112,
+      "driver_cost": 61.74224000000002,
+      "overflow_cost_common": 64.5436414340298,
+      "total_cost_common": 139.6570014340298,
+      "own_total_cost": 82.2417713823589,
+      "reference": "Estado S1 (87 medidas ruidosas y 3 reconstrucciones), idéntico para ambas rutas"
+    },
+    {
+      "solution": "S2_ACE",
+      "scenario": "S2",
+      "waste": "ACE",
+      "kg_expected_common": 671.164419102239,
+      "expected_overflows_common": 0.3373608475314681,
+      "transport_cost": 8.68088,
+      "driver_cost": 48.34592,
+      "overflow_cost_common": 6.747216950629362,
+      "total_cost_common": 63.77401695062936,
+      "own_total_cost": 58.04113262883875,
+      "reference": "Estado S1 (87 medidas ruidosas y 3 reconstrucciones), idéntico para ambas rutas"
+    },
+    {
+      "solution": "S1_TEX",
+      "scenario": "S1",
+      "waste": "TEX",
+      "kg_expected_common": 2172.4457912116923,
+      "expected_overflows_common": 0.49185420027044596,
+      "transport_cost": 16.4976,
+      "driver_cost": 70.09519999999999,
+      "overflow_cost_common": 14.75562600811338,
+      "total_cost_common": 101.34842600811336,
+      "own_total_cost": 87.27180097375897,
+      "reference": "Estado S1 (87 medidas ruidosas y 3 reconstrucciones), idéntico para ambas rutas"
+    },
+    {
+      "solution": "S1_ACE",
+      "scenario": "S1",
+      "waste": "ACE",
+      "kg_expected_common": 394.52466828043254,
+      "expected_overflows_common": 0.11851401034091827,
+      "transport_cost": 5.54164,
+      "driver_cost": 28.75376,
+      "overflow_cost_common": 2.3702802068183653,
+      "total_cost_common": 36.665680206818365,
+      "own_total_cost": 34.363956791397996,
+      "reference": "Estado S1 (87 medidas ruidosas y 3 reconstrucciones), idéntico para ambas rutas"
+    }
+  ],
+  "reference": "Reevaluación aproximada común, distinta de expectativas propias; incertidumbre de medida y ritmo."
+}

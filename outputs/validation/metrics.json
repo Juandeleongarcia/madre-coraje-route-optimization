@@ -1,0 +1,739 @@
+{
+  "selected_model": "baseline",
+  "selected_by": "MAE físico no censurado fuera de muestra en 3 folds internos",
+  "internal_mae": {
+    "baseline": 20.23639598703884,
+    "gamma": 25.896360984007625
+  },
+  "alpha": {
+    "TEX": 0.030014846819238897,
+    "ACE": 0.028286911853848032
+  },
+  "alpha_details": {
+    "TEX": {
+      "alpha": 0.030014846819238897,
+      "economic_indifference_risk": 0.112,
+      "marginal_collection_proxy_eur": 3.36,
+      "overflow_cost_eur": 30,
+      "max_fn_baseline_service_floor": 36,
+      "internal_n": 1419,
+      "objective": "coste_alertas + coste_episodio*FN; no peor FN que baseline económico",
+      "note": "Proxy de calibración, no coste exacto de rutas; α solo usa predicciones temporales internas."
+    },
+    "ACE": {
+      "alpha": 0.028286911853848032,
+      "economic_indifference_risk": 0.125,
+      "marginal_collection_proxy_eur": 2.5,
+      "overflow_cost_eur": 20,
+      "max_fn_baseline_service_floor": 5,
+      "internal_n": 390,
+      "objective": "coste_alertas + coste_episodio*FN; no peor FN que baseline económico",
+      "note": "Proxy de calibración, no coste exacto de rutas; α solo usa predicciones temporales internas."
+    }
+  },
+  "folds": [
+    {
+      "fold_cutoff": "2025-08-31",
+      "fold_end": "2025-12-31",
+      "family": "baseline",
+      "n_evaluation": 608,
+      "fits": {
+        "TEX": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 4430.426161629307,
+          "iterations": 56,
+          "n": 1152,
+          "censored": 202,
+          "missing_weight": 43,
+          "cutoff": "2025-08-29",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.2573968000069726,
+          "max_gradient": 0.07828620648156903,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        },
+        "ACE": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 958.6615240549519,
+          "iterations": 53,
+          "n": 301,
+          "censored": 56,
+          "missing_weight": 12,
+          "cutoff": "2025-08-27",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.09187069998006336,
+          "max_gradient": 0.021570136848872323,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        }
+      }
+    },
+    {
+      "fold_cutoff": "2025-08-31",
+      "fold_end": "2025-12-31",
+      "family": "gamma",
+      "n_evaluation": 608,
+      "fits": {
+        "TEX": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 4269.484197942661,
+          "iterations": 159,
+          "n": 1152,
+          "censored": 202,
+          "missing_weight": 43,
+          "cutoff": "2025-08-29",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.6179182000050787,
+          "max_gradient": 0.20930913593517708,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        },
+        "ACE": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 817.1674333251294,
+          "iterations": 150,
+          "n": 301,
+          "censored": 56,
+          "missing_weight": 12,
+          "cutoff": "2025-08-27",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.2516567000129726,
+          "max_gradient": 0.01839326886272699,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        }
+      }
+    },
+    {
+      "fold_cutoff": "2025-12-31",
+      "fold_end": "2026-04-30",
+      "family": "baseline",
+      "n_evaluation": 602,
+      "fits": {
+        "TEX": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 6205.091862112538,
+          "iterations": 57,
+          "n": 1625,
+          "censored": 301,
+          "missing_weight": 63,
+          "cutoff": "2025-12-31",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.27312030000030063,
+          "max_gradient": 0.19545787019330252,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        },
+        "ACE": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1408.2482755662197,
+          "iterations": 41,
+          "n": 436,
+          "censored": 74,
+          "missing_weight": 17,
+          "cutoff": "2025-12-31",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.06527809999533929,
+          "max_gradient": 0.058327895297139776,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        }
+      }
+    },
+    {
+      "fold_cutoff": "2025-12-31",
+      "fold_end": "2026-04-30",
+      "family": "gamma",
+      "n_evaluation": 602,
+      "fits": {
+        "TEX": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 6026.319843635645,
+          "iterations": 120,
+          "n": 1625,
+          "censored": 301,
+          "missing_weight": 63,
+          "cutoff": "2025-12-31",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.5243722000159323,
+          "max_gradient": 0.6407953657322877,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        },
+        "ACE": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1227.1468146375141,
+          "iterations": 113,
+          "n": 436,
+          "censored": 74,
+          "missing_weight": 17,
+          "cutoff": "2025-12-31",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.17378219999955036,
+          "max_gradient": 0.23758024364669694,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        }
+      }
+    },
+    {
+      "fold_cutoff": "2026-04-30",
+      "fold_end": "2026-08-31",
+      "family": "baseline",
+      "n_evaluation": 599,
+      "fits": {
+        "TEX": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 7997.224052980395,
+          "iterations": 60,
+          "n": 2100,
+          "censored": 395,
+          "missing_weight": 78,
+          "cutoff": "2026-04-29",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.3095712999929674,
+          "max_gradient": 0.2939482422815658,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        },
+        "ACE": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1807.1035639188183,
+          "iterations": 44,
+          "n": 563,
+          "censored": 100,
+          "missing_weight": 25,
+          "cutoff": "2026-04-29",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.07876200001919642,
+          "max_gradient": 0.022953063242281413,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        }
+      }
+    },
+    {
+      "fold_cutoff": "2026-04-30",
+      "fold_end": "2026-08-31",
+      "family": "gamma",
+      "n_evaluation": 599,
+      "fits": {
+        "TEX": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 7794.2244550868145,
+          "iterations": 111,
+          "n": 2100,
+          "censored": 395,
+          "missing_weight": 78,
+          "cutoff": "2026-04-29",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.651050500018755,
+          "max_gradient": 1.0862308353694203,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        },
+        "ACE": {
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1572.5112506563878,
+          "iterations": 114,
+          "n": 563,
+          "censored": 100,
+          "missing_weight": 25,
+          "cutoff": "2026-04-29",
+          "ridge": 6.0,
+          "quadrature_nodes": 32,
+          "elapsed_seconds": 0.20699649999733083,
+          "max_gradient": 0.06416197351860253,
+          "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+        }
+      }
+    }
+  ],
+  "train_n": 3262,
+  "holdout_n": 427,
+  "train_cutoff": "2026-08-31",
+  "holdout_start": "2026-09-02",
+  "holdout_end": "2026-11-20",
+  "metrics": {
+    "baseline": {
+      "TEX": {
+        "n": 244,
+        "mae": 23.979565196942968,
+        "rmse": 32.37252697832101,
+        "bias": -8.709323522980565,
+        "physical_non_censored": {
+          "n": 244,
+          "mae": 23.979565196942968,
+          "rmse": 32.37252697832101,
+          "bias": -8.709323522980565
+        },
+        "registered_non_censored": {
+          "n": 244,
+          "mae": 24.007434049401983,
+          "rmse": 32.428082711484386,
+          "bias": -8.737192375439582
+        },
+        "physical_all_known_proxy": {
+          "n": 323,
+          "mae": 22.41921930109994,
+          "rmse": 31.666008685542245,
+          "bias": -10.435275745437213
+        },
+        "registered_all_known": {
+          "n": 323,
+          "mae": 22.933460787168052,
+          "rmse": 31.99324940993754,
+          "bias": -10.949517231505325
+        },
+        "alerts": {
+          "tp": 78,
+          "fp": 57,
+          "fn": 3,
+          "tn": 199,
+          "actual_overflows": 81,
+          "recall": 0.9629629629629629,
+          "precision": 0.5777777777777777,
+          "f1": 0.7222222222222222,
+          "n": 337
+        },
+        "alpha": 0.030014846819238897,
+        "n_visits": 337,
+        "n_missing_weight": 14,
+        "interval_90_coverage_non_censored_proxy": 0.8975409836065574,
+        "interval_90_mean_width": 94.38106008936995,
+        "brier_visit_overflow": 0.06853777080680706,
+        "calibration": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 239,
+            "predicted": 0.012907391412802775,
+            "observed": 0.0502092050209205
+          },
+          {
+            "low": 0.1,
+            "high": 0.3,
+            "n": 32,
+            "predicted": 0.1423412944478499,
+            "observed": 0.28125
+          },
+          {
+            "low": 0.3,
+            "high": 0.5,
+            "n": 7,
+            "predicted": 0.45110946523304224,
+            "observed": 0.7142857142857143
+          },
+          {
+            "low": 0.5,
+            "high": 0.7,
+            "n": 9,
+            "predicted": 0.5823205330933531,
+            "observed": 0.6666666666666666
+          },
+          {
+            "low": 0.7,
+            "high": 0.9,
+            "n": 19,
+            "predicted": 0.8035418551704638,
+            "observed": 0.9473684210526315
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 31,
+            "predicted": 0.9758837801249592,
+            "observed": 1.0
+          }
+        ],
+        "median_alert_lead_days": 12.0,
+        "alert_scope": "anticipa etiqueta de episodio observado en visita, no momento exacto del primer cruce",
+        "interval_scope": "90% de proceso condicional; proxy físico clip(Y,0,C), sin garantía de cobertura de demanda censurada",
+        "weight_scope": "principal: E[min(A,C)] contra clip(Y,0,C), no censurados con peso; error demanda latente censurada no calculado"
+      },
+      "ACE": {
+        "n": 78,
+        "mae": 9.546415468818562,
+        "rmse": 12.523973493662357,
+        "bias": 7.494883373211839,
+        "physical_non_censored": {
+          "n": 78,
+          "mae": 9.546415468818562,
+          "rmse": 12.523973493662357,
+          "bias": 7.494883373211839
+        },
+        "registered_non_censored": {
+          "n": 78,
+          "mae": 9.546415468818562,
+          "rmse": 12.523973493662357,
+          "bias": 7.494883373211839
+        },
+        "physical_all_known_proxy": {
+          "n": 87,
+          "mae": 8.877947074987032,
+          "rmse": 11.955859763620046,
+          "bias": 6.4050541058628845
+        },
+        "registered_all_known": {
+          "n": 87,
+          "mae": 8.99174017843531,
+          "rmse": 11.99518849346784,
+          "bias": 6.29126100241461
+        },
+        "alerts": {
+          "tp": 10,
+          "fp": 17,
+          "fn": 0,
+          "tn": 63,
+          "actual_overflows": 10,
+          "recall": 1.0,
+          "precision": 0.37037037037037035,
+          "f1": 0.5405405405405406,
+          "n": 90
+        },
+        "alpha": 0.028286911853848032,
+        "n_visits": 90,
+        "n_missing_weight": 3,
+        "interval_90_coverage_non_censored_proxy": 0.9102564102564102,
+        "interval_90_mean_width": 40.02647024457079,
+        "brier_visit_overflow": 0.03451619864186648,
+        "calibration": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 66,
+            "predicted": 0.006500136770766024,
+            "observed": 0.0
+          },
+          {
+            "low": 0.1,
+            "high": 0.3,
+            "n": 6,
+            "predicted": 0.18319417640117155,
+            "observed": 0.0
+          },
+          {
+            "low": 0.3,
+            "high": 0.5,
+            "n": 6,
+            "predicted": 0.3486821774183486,
+            "observed": 0.3333333333333333
+          },
+          {
+            "low": 0.5,
+            "high": 0.7,
+            "n": 6,
+            "predicted": 0.5679351650680471,
+            "observed": 0.3333333333333333
+          },
+          {
+            "low": 0.7,
+            "high": 0.9,
+            "n": 3,
+            "predicted": 0.836232989372197,
+            "observed": 1.0
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 3,
+            "predicted": 0.9999717729440073,
+            "observed": 1.0
+          }
+        ],
+        "median_alert_lead_days": 23.0,
+        "alert_scope": "anticipa etiqueta de episodio observado en visita, no momento exacto del primer cruce",
+        "interval_scope": "90% de proceso condicional; proxy físico clip(Y,0,C), sin garantía de cobertura de demanda censurada",
+        "weight_scope": "principal: E[min(A,C)] contra clip(Y,0,C), no censurados con peso; error demanda latente censurada no calculado"
+      }
+    },
+    "gamma": {
+      "TEX": {
+        "n": 244,
+        "mae": 21.038501856246267,
+        "rmse": 29.253640458202813,
+        "bias": -1.8344572210846066,
+        "physical_non_censored": {
+          "n": 244,
+          "mae": 21.038501856246267,
+          "rmse": 29.253640458202813,
+          "bias": -1.8344572210846066
+        },
+        "registered_non_censored": {
+          "n": 244,
+          "mae": 21.066370708705286,
+          "rmse": 29.318119659750383,
+          "bias": -1.8623260735436233
+        },
+        "physical_all_known_proxy": {
+          "n": 323,
+          "mae": 19.15738159074312,
+          "rmse": 27.848566398112123,
+          "bias": -4.062549675534495
+        },
+        "registered_all_known": {
+          "n": 323,
+          "mae": 19.671623076811233,
+          "rmse": 28.151289710431104,
+          "bias": -4.576791161602606
+        },
+        "alerts": {
+          "tp": 78,
+          "fp": 58,
+          "fn": 3,
+          "tn": 198,
+          "actual_overflows": 81,
+          "recall": 0.9629629629629629,
+          "precision": 0.5735294117647058,
+          "f1": 0.7188940092165899,
+          "n": 337
+        },
+        "alpha": 0.030014846819238897,
+        "n_visits": 337,
+        "n_missing_weight": 14,
+        "interval_90_coverage_non_censored_proxy": 0.889344262295082,
+        "interval_90_mean_width": 82.75606910960241,
+        "brier_visit_overflow": 0.06090212393577238,
+        "calibration": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 236,
+            "predicted": 0.01225402888672491,
+            "observed": 0.038135593220338986
+          },
+          {
+            "low": 0.1,
+            "high": 0.3,
+            "n": 27,
+            "predicted": 0.18884536773874633,
+            "observed": 0.3333333333333333
+          },
+          {
+            "low": 0.3,
+            "high": 0.5,
+            "n": 16,
+            "predicted": 0.39612338829317123,
+            "observed": 0.375
+          },
+          {
+            "low": 0.5,
+            "high": 0.7,
+            "n": 4,
+            "predicted": 0.6033026186554972,
+            "observed": 0.75
+          },
+          {
+            "low": 0.7,
+            "high": 0.9,
+            "n": 11,
+            "predicted": 0.8192793544917542,
+            "observed": 1.0
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 43,
+            "predicted": 0.9863603493691808,
+            "observed": 1.0
+          }
+        ],
+        "median_alert_lead_days": 12.0,
+        "alert_scope": "anticipa etiqueta de episodio observado en visita, no momento exacto del primer cruce",
+        "interval_scope": "90% de proceso condicional; proxy físico clip(Y,0,C), sin garantía de cobertura de demanda censurada",
+        "weight_scope": "principal: E[min(A,C)] contra clip(Y,0,C), no censurados con peso; error demanda latente censurada no calculado"
+      },
+      "ACE": {
+        "n": 78,
+        "mae": 5.6169223215542665,
+        "rmse": 7.532973889340157,
+        "bias": -0.9987833768234367,
+        "physical_non_censored": {
+          "n": 78,
+          "mae": 5.6169223215542665,
+          "rmse": 7.532973889340157,
+          "bias": -0.9987833768234367
+        },
+        "registered_non_censored": {
+          "n": 78,
+          "mae": 5.6169223215542665,
+          "rmse": 7.532973889340157,
+          "bias": -0.9987833768234367
+        },
+        "physical_all_known_proxy": {
+          "n": 87,
+          "mae": 5.511778117103298,
+          "rmse": 7.511041734909914,
+          "bias": -1.3667799827469205
+        },
+        "registered_all_known": {
+          "n": 87,
+          "mae": 5.625571220551573,
+          "rmse": 7.6118833129849,
+          "bias": -1.4805730861951962
+        },
+        "alerts": {
+          "tp": 10,
+          "fp": 5,
+          "fn": 0,
+          "tn": 75,
+          "actual_overflows": 10,
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "f1": 0.8,
+          "n": 90
+        },
+        "alpha": 0.028286911853848032,
+        "n_visits": 90,
+        "n_missing_weight": 3,
+        "interval_90_coverage_non_censored_proxy": 0.8846153846153846,
+        "interval_90_mean_width": 22.622347320757594,
+        "brier_visit_overflow": 0.04521762320278359,
+        "calibration": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 77,
+            "predicted": 0.0017573483162342332,
+            "observed": 0.012987012987012988
+          },
+          {
+            "low": 0.1,
+            "high": 0.3,
+            "n": 3,
+            "predicted": 0.18412094641155333,
+            "observed": 0.3333333333333333
+          },
+          {
+            "low": 0.3,
+            "high": 0.5,
+            "n": 2,
+            "predicted": 0.372693488376158,
+            "observed": 1.0
+          },
+          {
+            "low": 0.5,
+            "high": 0.7,
+            "n": 2,
+            "predicted": 0.5799170522811387,
+            "observed": 0.5
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 6,
+            "predicted": 0.9838258046986685,
+            "observed": 0.8333333333333334
+          }
+        ],
+        "median_alert_lead_days": 23.0,
+        "alert_scope": "anticipa etiqueta de episodio observado en visita, no momento exacto del primer cruce",
+        "interval_scope": "90% de proceso condicional; proxy físico clip(Y,0,C), sin garantía de cobertura de demanda censurada",
+        "weight_scope": "principal: E[min(A,C)] contra clip(Y,0,C), no censurados con peso; error demanda latente censurada no calculado"
+      }
+    }
+  },
+  "final_fits": {
+    "baseline": {
+      "TEX": {
+        "success": true,
+        "status": 0,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "objective": 9808.650837371444,
+        "iterations": 72,
+        "n": 2571,
+        "censored": 498,
+        "missing_weight": 99,
+        "cutoff": "2026-08-31",
+        "ridge": 6.0,
+        "quadrature_nodes": 32,
+        "elapsed_seconds": 0.5741055999824312,
+        "max_gradient": 0.053530693088601033,
+        "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+      },
+      "ACE": {
+        "success": true,
+        "status": 0,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "objective": 2234.2168791610534,
+        "iterations": 50,
+        "n": 691,
+        "censored": 119,
+        "missing_weight": 36,
+        "cutoff": "2026-08-26",
+        "ridge": 6.0,
+        "quadrature_nodes": 32,
+        "elapsed_seconds": 0.09767930000089109,
+        "max_gradient": 0.09988757488548217,
+        "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+      }
+    },
+    "gamma": {
+      "TEX": {
+        "success": true,
+        "status": 0,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "objective": 9481.263140279743,
+        "iterations": 132,
+        "n": 2571,
+        "censored": 498,
+        "missing_weight": 99,
+        "cutoff": "2026-08-31",
+        "ridge": 6.0,
+        "quadrature_nodes": 32,
+        "elapsed_seconds": 1.1940362000023015,
+        "max_gradient": 0.19906131818026762,
+        "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+      },
+      "ACE": {
+        "success": true,
+        "status": 0,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "objective": 1916.81403923189,
+        "iterations": 113,
+        "n": 691,
+        "censored": 119,
+        "missing_weight": 36,
+        "cutoff": "2026-08-26",
+        "ridge": 6.0,
+        "quadrature_nodes": 32,
+        "elapsed_seconds": 0.2361638000002131,
+        "max_gradient": 0.37234143403631603,
+        "note": "Convolución Gamma+ruido normal; nulo no desbordado aporta F(C); sin sensores."
+      }
+    }
+  },
+  "elapsed_seconds": 23.161779099988053,
+  "uncertainty": "Gamma condicional; no bootstrap de parámetros; cold start usa efecto individual cero del grupo",
+  "limitations": [
+    "Eventos cortos no se identifican por separado; barrio omitido por confusión con identidad.",
+    "Verano escolar proxy julio/agosto; enero proxy post Navidad en ACE.",
+    "No coeficiente libre de fines de semana, exposición casi constante.",
+    "Intervalos condicionales de proceso, no cobertura garantizada de demanda latente censurada.",
+    "Alerta anticipa episodio observado en visita, no su instante exacto de inicio."
+  ]
+}

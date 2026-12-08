@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proyecto académico local de logística inversa: rutas, predicción y decisión económica.">
+  <title>Madre Coraje · Operaciones</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script defer src="vendor/leaflet/leaflet.js"></script>
+  <script defer src="vendor/plotly.min.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+  <aside class="sidebar" aria-label="Navegación principal">
+    <a class="brand" href="#operaciones" aria-label="Madre Coraje, inicio">
+      <span class="brand-mark" aria-hidden="true">mc<span>·</span></span>
+      <span>Madre Coraje<small>OPERACIONES Y DATOS</small></span>
+    </a>
+    <div class="workspace-label">DELEGACIÓN DE JEREZ</div>
+    <nav>
+      <button class="nav-item active" data-view="operaciones" aria-current="page"><span class="nav-icon">↗</span><span>Operaciones y rutas</span></button>
+      <button class="nav-item" data-view="historico"><span class="nav-icon">▥</span><span>Diagnóstico histórico</span></button>
+      <button class="nav-item" data-view="modelo"><span class="nav-icon">∿</span><span>Modelo predictivo</span></button>
+      <button class="nav-item" data-view="direccion"><span class="nav-icon">◈</span><span>Dirección y decisión</span></button>
+    </nav>
+    <div class="sidebar-bottom"><span class="local-dot"></span> ENTORNO LOCAL<span class="project-note">Proyecto académico · UAX<br>No es una aplicación oficial de la entidad.</span></div>
+  </aside>
+  <main id="main">
+    <header class="topbar"><div class="breadcrumb">Jerez de la Frontera <span>/</span> <strong id="breadcrumb">Operaciones y rutas</strong></div><div class="topbar-tag"><span></span> Datos calculados en Python</div></header>
+    <div id="loading" class="loading" role="status">Cargando los resultados del proyecto…</div>
+    <div id="error" class="error-box" role="alert" hidden></div>
+    <div id="application" hidden>
+      <section id="view-operaciones" class="view active" aria-labelledby="title-operaciones">
+        <div class="page-heading"><div><div class="eyebrow">PLANIFICACIÓN DIARIA</div><h1 id="title-operaciones">Operaciones y rutas</h1><p>Una jornada, dos escenarios. Cada parada tiene una razón.</p></div><div class="date-chip"><span>LUNES</span><strong>23 noviembre 2026</strong><small>Información disponible a las 06:00</small></div></div>
+        <div class="toolbar"><div class="filters"><label>Escenario<select id="scenario-select"><option value="S1">Con sensores</option><option value="S2">Sin sensores</option></select></label><label>Residuo<select id="waste-select"><option value="TEX">Textil</option><option value="ACE">Aceite</option></select></label></div><div class="toolbar-actions"><button class="button secondary" id="print-route">Imprimir hoja</button><button class="button primary" id="download-route"><span aria-hidden="true">↓</span> Descargar CSV</button></div></div>
+        <div id="operation-kpis" class="kpi-grid"></div>
+        <div class="operations-layout"><article class="card map-card"><div class="card-heading"><div><h2>Plan de recogida</h2><p id="map-subtitle">Red de contenedores y viajes desde Guadalcacín</p></div><button class="button quiet" id="fit-map">Centrar mapa</button></div><div id="map" aria-label="Mapa geográfico esquemático de los contenedores y viajes de Jerez"></div><div class="map-footer"><div class="fill-legend"><span>Llenado</span><i class="fill-gradient"></i><span>0%</span><span>100%</span></div><span class="map-disclaimer">Vista geográfica local sin calles · Conexiones esquemáticas · Km de la matriz original</span></div></article><aside class="card day-card"><div class="card-heading"><div><h2>La jornada</h2><p>Un vehículo. Viajes consecutivos.</p></div></div><div id="day-timeline"></div><div id="route-status" class="route-status"></div><div class="small-note">La reserva utiliza la capacidad completa de cada contenedor; la carga esperada es una estimación distinta.</div></aside></div>
+        <div class="two-column"><article class="card"><div class="card-heading"><div><h2>Resumen de viajes</h2><p>Salida y regreso a BASE, con descarga incluida</p></div><span class="badge">RECONSTRUIDO / PLANIFICADO</span></div><div id="trip-table" class="table-wrap"></div></article><article class="card"><div class="card-heading"><div><h2>Desglose económico</h2><p>Coste activo y episodios nuevos esperados</p></div></div><div id="cost-breakdown"></div><div id="risk-note" class="small-note"></div></article></div>
+        <article class="card route-sheet"><div class="card-heading"><div><h2>Hoja de ruta del conductor</h2><p id="route-sheet-subtitle"></p></div><span class="badge green">ORDEN DE SERVICIO</span></div><div id="stop-table" class="table-wrap"></div></article>
+        <article class="card"><div class="card-heading"><div><h2>Contenedores aplazados</h2><p>Todos los puntos quedan atendidos o identificados aquí.</p></div><span id="deferred-count" class="badge"></span></div><div id="deferred-table" class="table-wrap"></div></article>
+      </section>
+      <section id="view-historico" class="view" aria-labelledby="title-historico">
+        <div class="page-heading"><div><div class="eyebrow">SISTEMA TRADICIONAL · 2025</div><h1 id="title-historico">Visitar más no siempre es recoger mejor</h1><p>Observaciones reales del caso docente, con kilómetros y tiempos reconstruidos.</p></div><span class="badge">AÑO COMPLETO 2025</span></div>
+        <div id="history-kpis" class="kpi-grid"></div>
+        <article class="card"><div class="card-heading"><div><h2>Dos residuos, un mismo problema</h2><p>Los porcentajes incluyen todas las visitas, también las que carecen de peso.</p></div></div><div id="history-table" class="table-wrap"></div></article>
+        <div class="two-column"><article class="card"><div class="card-heading"><div><h2>Recogidas a lo largo del año</h2><p>Kg registrados por mes; los pesos ausentes no se sustituyen por cero.</p></div></div><div id="history-monthly-chart" class="chart"></div></article><article class="card"><div class="card-heading"><div><h2>Desbordamientos y visitas casi vacías</h2><p>Una cadencia fija atiende contenedores con ritmos distintos.</p></div></div><div id="history-state-chart" class="chart"></div></article></div>
+        <article class="card"><div class="card-heading"><div><h2>Heterogeneidad por contenedor</h2><p>Porcentaje de desbordamientos observado en 2025. Desplace y amplíe para explorar.</p></div></div><div id="history-container-chart" class="chart wide"></div></article>
+        <div class="method-note"><strong>Cómo leer estas cifras</strong><p>Visitas, estados y kg registrados proceden del histórico de 2025. Los km, horas y costes de ruta se reconstruyen con las visitas anotadas, la matriz y retornos a BASE. El orden no es un itinerario histórico observado. Los kg físicos estimados incluyen imputaciones identificadas y límites de capacidad.</p></div>
+      </section>
+      <section id="view-modelo" class="view" aria-labelledby="title-modelo">
+        <div class="page-heading"><div><div class="eyebrow">VALIDACIÓN TEMPORAL · SIN SENSORES</div><h1 id="title-modelo">Predecir con información disponible</h1><p>Acumulación no negativa, censura e incertidumbre: del histórico a una decisión.</p></div><div class="date-chip"><span>CORTE DE ENTRENAMIENTO</span><strong>31 agosto 2026</strong><small>La validación posterior permanece separada.</small></div></div>
+        <div class="model-method"><div><span class="step-label">01 / ACUMULACIÓN</span><h2>Gamma censurada</h2><p>Media diaria positiva integrada entre vaciados; estacionalidad, tendencia y efectos regularizados. Un desborde aporta una cota, no una demanda exacta.</p></div><div><span class="step-label">02 / COMPARACIÓN</span><h2>Baseline interpretable</h2><p>Tasas constantes con agrupación y censura. El modelo operativo se elige con particiones temporales internas.</p></div><div><span class="step-label">03 / CONTRASTE</span><h2>Sensores aislados</h2><p>Las lecturas solo se comparan después de congelar las predicciones y las rutas sin sensores.</p></div></div>
+        <div id="model-status" class="method-note"></div>
+        <article class="card"><div class="card-heading"><div><h2>Precisión y alertas por residuo</h2><p>MAE y RMSE en kg. Consulte el tamaño y el tipo de observación de cada métrica.</p></div></div><div id="model-table" class="table-wrap"></div></article>
+        <div class="two-column"><article class="card"><div class="card-heading"><div><h2>Predicción frente a observación</h2><p>Masa física aproximada en visitas pesadas; demanda latente censurada excluida.</p></div></div><div id="prediction-chart" class="chart"></div></article><article class="card"><div class="card-heading"><div><h2>Alertas de desbordamiento</h2><p>Anticipar el episodio observado en visita no revela cuándo comenzó.</p></div><select id="confusion-waste" aria-label="Residuo de matriz de confusión"><option value="TEX">Textil</option><option value="ACE">Aceite</option></select></div><div id="confusion-chart" class="chart"></div></article></div>
+        <div class="two-column"><article class="card"><div class="card-heading"><div><h2>Incertidumbre predictiva</h2><p>Predicción e intervalo físico. No se conoce la demanda excedente de los censurados.</p></div></div><div id="interval-chart" class="chart"></div></article><article class="card"><div class="card-heading"><div><h2>Calibración del riesgo</h2><p>Probabilidad prevista frente a frecuencia observada; grupos con su tamaño.</p></div></div><div id="calibration-chart" class="chart"></div></article></div>
+        <article class="card"><div class="card-heading"><div><h2>Contraste independiente del 23 de noviembre</h2><p>Medidas ruidosas a las 06:00. Las tres ausencias no se tratan como verdad observada.</p></div><span id="sensor-n" class="badge"></span></div><div id="sensor-kpis" class="mini-kpis"></div><div id="sensor-chart" class="chart"></div></article>
+        <div class="method-note"><strong>Límites que importan</strong><p>Los eventos cortos y los fines de semana están poco identificados con intervalos de 14 o 28 días. Los contenedores nuevos dependen de información compartida. Los estados de desborde validan episodios; su demanda latente y hora de inicio son desconocidas. La báscula y el sensor tienen ruido y no se confunden con masa física exacta.</p></div>
+      </section>
+      <section id="view-direccion" class="view" aria-labelledby="title-direccion">
+        <div class="page-heading"><div><div class="eyebrow">DECISIÓN ECONÓMICA</div><h1 id="title-direccion">Información que debe justificar su coste</h1><p>Comparación diaria y anual bajo condiciones comunes. La recomendación depende de los resultados.</p></div><span class="badge">AÑO TIPO SIMULADO</span></div>
+        <div id="economic-kpis" class="kpi-grid"></div><div id="recommendation" class="recommendation"></div>
+        <article class="card"><div class="card-heading"><div><h2>Las cuatro soluciones de la jornada</h2><p>Costes previstos por cada escenario; la evaluación común se identifica por separado.</p></div></div><div id="daily-table" class="table-wrap"></div><div class="card-heading"><div><h3>Reevaluación con referencia común</h3><p>Las mismas observaciones ruidosas y reconstrucciones para valorar ambas rutas.</p></div></div><div id="daily-common-table" class="table-wrap"></div><div id="daily-common" class="small-note"></div></article>
+        <div class="two-column"><article class="card"><div class="card-heading"><div><h2>Coste anual equivalente</h2><p>Transporte, conductor, episodios y sensores. Sin doble amortización.</p></div></div><div id="annual-cost-chart" class="chart"></div></article><article class="card"><div class="card-heading"><div><h2>¿A qué precio cambia la decisión?</h2><p>Sensibilidad contable del precio instalado, manteniendo las políticas.</p></div></div><div id="sensitivity-chart" class="chart"></div><div id="sensitivity-note" class="small-note"></div></article></div>
+        <article class="card"><div class="card-heading"><div><h2>Balance del año tipo</h2><p>Misma demanda depositada para cada política; estados y recogidas evolucionan por separado.</p></div></div><div id="annual-table" class="table-wrap"></div></article>
+        <div class="two-column"><article class="card"><div class="card-heading"><div><h2>Sensorización parcial</h2><p>Subconjuntos comparados con las mismas trayectorias de demanda.</p></div></div><div id="partial-chart" class="chart"></div></article><article class="card"><div class="card-heading"><div><h2>Prioridad de instalación</h2><p id="ranking-description">Ranking orientativo; no es una solución globalmente óptima.</p></div></div><div id="ranking-table" class="table-wrap ranking-wrap"></div></article></div>
+        <div class="method-note"><strong>Una simulación es evidencia condicionada</strong><p>El año tipo no es un año observado ni se obtiene multiplicando un lunes. Comparte demanda entre políticas y cuenta cada episodio una vez hasta el vaciado. La incertidumbre del modelo, los shocks y la convención salarial pueden cambiar los ahorros. Para escalar a 20 naves y 1.512 contenedores se requieren asignación por depósito, modelos compartidos con efectos locales y planificación por lotes.</p></div>
+      </section>
+      <footer class="page-footer"><span>Proyecto académico · Ingeniería Matemática · UAX</span><span id="run-label"></span></footer>
+    </div>
+  </main>
+</body>
+</html>

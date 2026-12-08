@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "pytest_total": 54,
+  "pytest_failures": 0,
+  "browser": "PASS",
+  "browser_external_requests": 0,
+  "browser_js_exceptions": 0,
+  "routes_valid": [
+    "S2_TEX",
+    "S2_ACE",
+    "S1_TEX",
+    "S1_ACE"
+  ],
+  "original_hashes": {
+    "data/raw/contenedores.csv": true,
+    "data/raw/historico_recogidas.csv": true,
+    "data/raw/lecturas_sensores.csv": true,
+    "data/raw/matriz_distancias.csv": true,
+    "docs/assignment/ENUNCIADO.pdf": true
+  },
+  "s2_isolation": "CLI completo con acceso al sensor bloqueado, hashes invariantes; test_integration.py",
+  "reproducibility": "Dos pipelines completos ejecutados; test CLI y semillas; no certificado de idénticos tiempos de ejecución",
+  "pip_check": "No broken requirements found",
+  "pending": [
+    "Auditoría final y limpieza: siguiente prompt por instrucción del usuario",
+    "GitHub y estudio de GitHub Pages: fase4, sin publicación actual",
+    "Presentación/guion/ensayo: fase3",
+    "Q6.01: cruce de precio teórico exigente; sin cambio moderado demostrado en riesgo/capacidad explorados",
+    "Autorización de publicación pública de material docente no encontrada"
+  ],
+  "requirements": {
+    "Cumplido": 118,
+    "Pendiente de Fase 3": 3,
+    "Parcialmente cumplido": 2,
+    "No aplicable (alcance sustituido/opcional)": 3
+  }
+}

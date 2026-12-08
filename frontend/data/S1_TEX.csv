@@ -1,0 +1,65 @@
+﻿viaje,evento,orden,id,barrio,hora,kg_esperados,motivo,fin_servicio
+1.0000,SALIDA BASE,0.0000,BASE,Guadalcacín,08:00:00,,,
+1.0000,RECOGIDA,1.0000,TEX-040,La Granja,08:09:36,204.2506,,08:15:36
+1.0000,RECOGIDA,2.0000,TEX-044,La Granja,08:17:01,216.5884,,08:23:01
+1.0000,RECOGIDA,3.0000,TEX-008,San Miguel,08:30:52,214.0601,,08:36:52
+1.0000,RECOGIDA,4.0000,TEX-007,San Miguel,08:37:22,216.1933,,08:43:22
+1.0000,RECOGIDA,5.0000,TEX-005,Centro,08:46:39,147.5651,,08:52:39
+1.0000,RECOGIDA,6.0000,TEX-059,Guadalcacín,09:10:20,217.6321,,09:16:20
+1.0000,RETORNO Y DESCARGA,7.0000,BASE,Guadalcacín,09:16:58,1216.2896,,09:36:58
+2.0000,SALIDA BASE,0.0000,BASE,Guadalcacín,09:36:58,,,
+2.0000,RECOGIDA,1.0000,TEX-028,Picadueñas,09:55:02,218.0525,,10:01:02
+2.0000,RECOGIDA,2.0000,TEX-025,Picadueñas,10:03:44,167.5686,,10:09:44
+2.0000,RECOGIDA,3.0000,TEX-023,La Plata,10:13:07,201.8198,,10:19:07
+2.0000,RECOGIDA,4.0000,TEX-030,Hijuela de Lérida,10:22:11,194.1107,,10:28:11
+2.0000,RECOGIDA,5.0000,TEX-060,Guadalcacín,10:52:48,184.6321,,10:58:48
+2.0000,RETORNO Y DESCARGA,6.0000,BASE,Guadalcacín,11:00:16,966.1837,,11:20:16
+,APLAZADO,,TEX-001,Centro,,98.1515,riesgo_inferior_umbral,
+,APLAZADO,,TEX-002,Centro,,25.1898,riesgo_inferior_umbral,
+,APLAZADO,,TEX-003,Centro,,37.3473,riesgo_inferior_umbral,
+,APLAZADO,,TEX-004,Centro,,74.5672,riesgo_inferior_umbral,
+,APLAZADO,,TEX-006,Centro,,7.9443,riesgo_inferior_umbral,
+,APLAZADO,,TEX-009,San Miguel,,83.7767,riesgo_inferior_umbral,
+,APLAZADO,,TEX-010,San Miguel,,121.5331,riesgo_inferior_umbral,
+,APLAZADO,,TEX-011,Santiago,,95.7279,riesgo_inferior_umbral,
+,APLAZADO,,TEX-012,Santiago,,60.5027,riesgo_inferior_umbral,
+,APLAZADO,,TEX-013,Santiago,,24.5883,riesgo_inferior_umbral,
+,APLAZADO,,TEX-014,Santiago,,29.5009,riesgo_inferior_umbral,
+,APLAZADO,,TEX-015,San Benito,,55.6043,riesgo_inferior_umbral,
+,APLAZADO,,TEX-016,San Benito,,11.4871,riesgo_inferior_umbral,
+,APLAZADO,,TEX-017,San Benito,,3.9626,riesgo_inferior_umbral,
+,APLAZADO,,TEX-018,San Benito,,110.5641,riesgo_inferior_umbral,
+,APLAZADO,,TEX-019,San Benito,,25.5783,riesgo_inferior_umbral,
+,APLAZADO,,TEX-020,La Plata,,145.7190,riesgo_inferior_umbral,
+,APLAZADO,,TEX-021,La Plata,,85.2393,riesgo_inferior_umbral,
+,APLAZADO,,TEX-022,La Plata,,49.4257,riesgo_inferior_umbral,
+,APLAZADO,,TEX-024,La Plata,,142.5089,riesgo_inferior_umbral,
+,APLAZADO,,TEX-026,Picadueñas,,65.4678,riesgo_inferior_umbral,
+,APLAZADO,,TEX-027,Picadueñas,,142.5417,riesgo_inferior_umbral,
+,APLAZADO,,TEX-029,Hijuela de Lérida,,39.2701,riesgo_inferior_umbral,
+,APLAZADO,,TEX-031,Hijuela de Lérida,,129.8261,riesgo_inferior_umbral,
+,APLAZADO,,TEX-032,Hijuela de Lérida,,153.2314,riesgo_inferior_umbral,
+,APLAZADO,,TEX-033,Chapín,,53.4346,riesgo_inferior_umbral,
+,APLAZADO,,TEX-034,Chapín,,67.0220,riesgo_inferior_umbral,
+,APLAZADO,,TEX-035,Chapín,,24.6753,riesgo_inferior_umbral,
+,APLAZADO,,TEX-036,Chapín,,46.0602,riesgo_inferior_umbral,
+,APLAZADO,,TEX-037,El Pelirón,,13.2884,riesgo_inferior_umbral,
+,APLAZADO,,TEX-038,El Pelirón,,55.1984,riesgo_inferior_umbral,
+,APLAZADO,,TEX-039,El Pelirón,,102.2707,riesgo_inferior_umbral,
+,APLAZADO,,TEX-041,La Granja,,83.8908,riesgo_inferior_umbral,
+,APLAZADO,,TEX-042,La Granja,,129.2365,riesgo_inferior_umbral,
+,APLAZADO,,TEX-043,La Granja,,22.7858,riesgo_inferior_umbral,
+,APLAZADO,,TEX-045,Zona Norte,,26.4741,riesgo_inferior_umbral,
+,APLAZADO,,TEX-046,Zona Norte,,142.8808,riesgo_inferior_umbral,
+,APLAZADO,,TEX-047,Zona Norte,,51.3897,riesgo_inferior_umbral,
+,APLAZADO,,TEX-048,Zona Norte,,95.9295,riesgo_inferior_umbral,
+,APLAZADO,,TEX-049,Zona Norte,,79.2906,riesgo_inferior_umbral,
+,APLAZADO,,TEX-050,Montealto,,46.1478,riesgo_inferior_umbral,
+,APLAZADO,,TEX-051,Montealto,,102.2489,riesgo_inferior_umbral,
+,APLAZADO,,TEX-052,Montealto,,54.7264,riesgo_inferior_umbral,
+,APLAZADO,,TEX-053,Montealto,,58.4789,riesgo_inferior_umbral,
+,APLAZADO,,TEX-054,Estancia Barrera,,90.0274,riesgo_inferior_umbral,
+,APLAZADO,,TEX-055,Estancia Barrera,,140.0024,riesgo_inferior_umbral,
+,APLAZADO,,TEX-056,Estancia Barrera,,108.4694,riesgo_inferior_umbral,
+,APLAZADO,,TEX-057,Estancia Barrera,,110.1638,riesgo_inferior_umbral,
+,APLAZADO,,TEX-058,Guadalcacín,,34.8631,riesgo_inferior_umbral,

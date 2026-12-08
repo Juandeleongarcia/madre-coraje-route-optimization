@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "outputs/planning/S2_TEX.json": "facafb8e1aa4810da63055fa9fb137c27f205235ec5411822b405bbb0f6d8522",
+    "outputs/planning/S2_ACE.json": "56d927a205df6aee46ad4571c33f879faa5e0bf86a4013cdc44d15ded5424be3",
+    "outputs/planning/S2_predictions.json": "13dbefa7b53612005834483796075144cda6cbbe7951d4f631411e7737c39125",
+    "models/baseline.json": "2886da84276bd974a3b9fc7f9da5612f058299ab06276be747aa9c86fdd87257",
+    "models/gamma.json": "b23875059e2b98996857f0ce837d647092d7014d58c9c503979c474b0e718bc9"
+  },
+  "cutoff": "2026-08-31",
+  "emission": "2026-11-23 06:00 Europe/Madrid",
+  "sensors_read": false
+}
